@@ -1,0 +1,276 @@
+{
+  "research_metadata": {
+    "business_name": "Master Multi-Tasker - Christchurch Handyman Services",
+    "research_date": "2026-03-26T00:00:00Z",
+    "confidence_score": "95%",
+    "data_sources": ["neighbourly", "facebook", "web_search"],
+    "researcher": "WPP-1.0-Business-Researcher"
+  },
+  "business_identity": {
+    "name": "Master Multi-Tasker - Christchurch Handyman Services",
+    "owner": "Steve (Stephen)",
+    "description": "Qualified Tradesman with Advanced Trade Certificates. With 43 years experience, specializes in small jobs that larger contractors won't take.",
+    "established": "43 years experience (tradesman)",
+    "business_type": "Handyman Services",
+    "location": {
+      "address": "Rosefield Lane, Northcote, Christchurch",
+      "city": "Christchurch",
+      "region": "Canterbury",
+      "country": "New Zealand",
+      "service_areas": ["Northcote", "Redwood", "Mairehau", "Christchurch wider area"]
+    }
+  },
+  "contact_information": {
+    "phones": ["027 4086 199", "027 408 6199"],
+    "social_profiles": {
+      "facebook": "https://www.facebook.com/MasterMultiTasker/",
+      "neighbourly": "https://cdn.neighbourly.co.nz/business/master-multi-tasker-christchurch-handyman-services"
+    },
+    "website": "https://www.facebook.com/MasterMultiTasker/"
+  },
+  "services_products": {
+    "categories": ["Handyman Services", "Home Maintenance", "Small Repairs"],
+    "services": [
+      "Hand/mobility rails fitted",
+      "Sticking doors sorted",
+      "Cleaning heat pump filters",
+      "Small painting and touch-up jobs",
+      "Pictures, mirrors and wall fixtures hung",
+      "Gold and silver jewelry cleaning",
+      "Batteries changes",
+      "Furniture fixing",
+      "Installing garage shelving",
+      "Alloy joinery maintenance",
+      "Roll up hose reels fitted",
+      "Clothes lines installed",
+      "Caravan/motorhome handyman work",
+      "Rejuvenating/repairing outdoor furniture",
+      "Installing kitchen/home cabinetry",
+      "Hang curtains and rails",
+      "Flat pack assembly",
+      "Small carpentry jobs",
+      "Garden tidy/pruning",
+      "Deck staining/painting",
+      "Window catch replacement",
+      "Install insulation on sectional garage doors",
+      "Door trimming for new carpet",
+      "Silicone/caulking installation",
+      "Wall repairs",
+      "Custom solutions (thinking outside the box jobs)",
+      "Sectional garage door insulation"
+    ],
+    "specialties": [
+      "Small jobs that larger contractors won't take",
+      "Custom creative solutions",
+      "Qualified tradesman expertise (43 years)",
+      "Advanced Trade Certificates"
+    ],
+    "discounts": "GOLD CARD DISCOUNT AVAILABLE"
+  },
+  "team_staff": {
+    "owner": "Steve (Stephen)",
+    "experience": "43 years",
+    "credentials": "Qualified Tradesman with Advanced Trade Certificates"
+  },
+  "market_position": {
+    "unique_selling_propositions": [
+      "Qualified Tradesman (not just a handyman)",
+      "43 years experience",
+      "Specializes in small jobs others won't do",
+      "Custom creative solutions",
+      "Gold Card discount available",
+      "Free quotes",
+      "Word-of-mouth driven business"
+    ],
+    "target_audience": "Homeowners with small to medium maintenance jobs, seniors (Gold Card discount), people needing custom solutions",
+    "differentiators": "More than just a handyman - a Qualified Tradesman with advanced certificates and 43 years experience"
+  },
+  "brand_identity": {
+    "voice": "Friendly, approachable, professional, reliable, community-focused",
+    "personality": "Steve AKA Master Multi-Tasker - uses emoji, casual yet professional tone",
+    "values": [
+      "Quality workmanship",
+      "Helpful and reliable service",
+      "Creative problem-solving",
+      "Attention to detail",
+      "Community engagement"
+    ],
+    "tagline": "The Christchurch Handyman you've been looking for!",
+    "key_messages": [
+      "I'm more than just a handyman - I'm a Qualified Tradesman",
+      "There's not much I can't do",
+      "Specialising in the small jobs you just can't get to",
+      "Love ticking these little jobs off for my customers"
+    ]
+  },
+  "content_inventory": {
+    "recent_posts": [
+      {
+        "title": "All fixed up!",
+        "date": "587 days ago",
+        "content": "Fixed up this wall recently - customer will add their own top coat",
+        "images": 3
+      },
+      {
+        "title": "New silicone installed",
+        "date": "597 days ago",
+        "content": "Old silicone removed and new installed",
+        "images": 2
+      },
+      {
+        "title": "New caulking looking fresh!",
+        "date": "604 days ago",
+        "content": "Removed old caulking and installed new polymer caulking in bathroom",
+        "images": 2
+      },
+      {
+        "title": "Custom bunny fence",
+        "date": "1413 days ago",
+        "content": "Custom bunny fence - thinking outside the box job",
+        "images": 3,
+        "engagement": "10 likes, 1 thanks, 4 replies"
+      },
+      {
+        "title": "Sectional garage door insulation",
+        "date": "1400 days ago",
+        "content": "Fully insulated sectional garage doors",
+        "images": 2
+      }
+    ],
+    "post_themes": [
+      "Before/after transformations",
+      "Custom solutions",
+      "Small job examples",
+      "Seasonal maintenance",
+      "Customer testimonials implied"
+    ],
+    "engagement_style": "Uses emojis (🙋‍♂, ☀️, ✨👌, 🥶), friendly and approachable tone, shows work photos"
+  },
+  "customer_insights": {
+    "praised_for": [
+      "Quality workmanship",
+      "Reliability",
+      "Word-of-mouth recommendations",
+      "Creative solutions",
+      "Attention to detail"
+    ],
+    "common_questions": [
+      "Services offered (comprehensive list needed)",
+      "Door trimming after new carpet",
+      "Custom solutions for unique problems"
+    ],
+    "customer_demographics": "Homeowners in Christchurch area, particularly Northcote, Redwood, Mairehau",
+    "sentiment_summary": "Very positive - high engagement on posts, word-of-mouth driven, repeat customers mentioned"
+  },
+  "seo_keywords": [
+    "handyman christchurch",
+    "christchurch handyman",
+    "handyman service",
+    "home handyman",
+    "home maintenance",
+    "local home handyman service",
+    "trustworthy handyman",
+    "caravan handyman",
+    "curtain hanging",
+    "deck painting",
+    "deck staining",
+    "flat pack assembly",
+    "garden pruning",
+    "garden tidy",
+    "general maintenance",
+    "small carpentry jobs",
+    "small painting jobs",
+    "touch up painting",
+    "window catch replacement",
+    "fixing doors",
+    "fixing outdoor furniture",
+    "hanging curtain rails",
+    "hanging pictures",
+    "hanging wall fixtures",
+    "installing adjustable shelving",
+    "installing cabinetry",
+    "installing curtain rails",
+    "installing curtains",
+    "installing garage shelving",
+    "installing shelving",
+    "outdoor furniture repair",
+    "painting touch up",
+    "rejuvenating outdoor furniture",
+    "cleaning driveway",
+    "cleaning patio"
+  ],
+  "industry_context": {
+    "industry": "Handyman Services",
+    "location_market": "Christchurch, Canterbury, New Zealand",
+    "competitors": [
+      {
+        "name": "Handyman Christchurch | Handyman Maintenance Services Ltd",
+        "owner": "Simon Bennett",
+        "phone": "027 548 2083",
+        "experience": "23 years",
+        "specialty": "Building maintenance for businesses and commercial property owners",
+        "positioning": "Not a franchise, commercial focus, team of tradespeople",
+        "url": "https://handymanchristchurch.co.nz/"
+      },
+      {
+        "name": "Mike's Mowing & Handyman Services",
+        "owner": "Mike Enright",
+        "phone": "027 7884 908",
+        "specialty": "Lawn mowing, gardening, handyman jobs",
+        "positioning": "Property works inside and out"
+      },
+      {
+        "name": "Handyman Group",
+        "phone": "0800 428 400",
+        "positioning": "Franchise model, multiple handymen, trade qualified"
+      },
+      {
+        "name": "City Handyman",
+        "phone": "027 245 5226",
+        "specialty": "Complete building renovations, small jobs"
+      }
+    ],
+    "competitive_advantages": [
+      "43 years experience (vs 23 for main competitor)",
+      "Qualified Tradesman with Advanced Trade Certificates",
+      "Focus on small jobs (competitors focus on larger/commercial)",
+      "Personal one-on-one service (not a franchise)",
+      "Creative custom solutions"
+    ]
+  },
+  "business_operations": {
+    "hours": "Not specified on online profiles",
+    "payment_methods": "Not specified",
+    "service_radius": "Christchurch wider area",
+    "booking_method": "Call or text 027 4086 199",
+    "quote_policy": "Free quotes available"
+  },
+  "content_assets": {
+    "images_count": "20+ (from Neighbourly posts)",
+    "videos_count": 0,
+    "blog_posts_count": 0,
+    "social_posts_count": "20+ on Neighbourly",
+    "documents_count": 0
+  },
+  "data_gaps": [
+    "Google Business Profile not found in searches",
+    "No independent website (uses Facebook)",
+    "Email address not publicly listed",
+    "Business hours not specified",
+    "Specific address not fully listed (Rosefield Lane, Northcote)",
+    "No Google Reviews data available",
+    "No Yelp presence (Yelp not commonly used in NZ)",
+    "Instagram not found",
+    "Pricing information not available"
+  ],
+  "next_steps_recommended": [
+    "Create Google Business Profile for better local SEO",
+    "Create independent website for professional presence",
+    "Collect and showcase customer testimonials",
+    "Develop service packages with transparent pricing",
+    "Create before/after photo gallery",
+    "Implement online booking system",
+    "Develop email marketing list",
+    "Expand social media presence to Instagram"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "instance_name": "mastermultitaskerchristchurchhandymanservices.2",
+  "wordpress_port": 8080,
+  "phpmyadmin_port": 8081,
+  "wordpress_url": "http://localhost:8080",
+  "admin_url": "http://localhost:8080/wp-admin",
+  "phpmyadmin_url": "http://localhost:8081",
+  "created_at": "2026-03-25T21:08:00+00:00",
+  "credentials": {
+    "username": "Barry",
+    "password": "Sadza3005",
+    "email": "buttersnoco@gmail.com"
+  }
+}

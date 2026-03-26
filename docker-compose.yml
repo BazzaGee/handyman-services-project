@@ -1,0 +1,71 @@
+services:
+  wordpress:
+    image: wordpress:latest
+    container_name: mastermultitaskerchristchurchhandymanservices-2_wordpress
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: mysql:3306
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wp_user
+      WORDPRESS_DB_PASSWORD: wp_password
+      WORDPRESS_TABLE_PREFIX: wp_
+      WORDPRESS_DEBUG: 1
+    volumes:
+      - ./wordpress:/var/www/html
+      - ./php/php.ini:/usr/local/etc/php/conf.d/custom.ini
+      - ./wp-cli.phar:/usr/local/bin/wp
+      - wpcli_cache:/var/www/.wp-cli/cache
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - wordpress_network
+    restart: unless-stopped
+
+  mysql:
+    image: mysql:8.0
+    container_name: mastermultitaskerchristchurchhandymanservices-2_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password_mastermultitaskerchristchurchhandymanservices-2
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wp_user
+      MYSQL_PASSWORD: wp_password
+    volumes:
+      - ./mysql-data:/var/lib/mysql
+    networks:
+      - wordpress_network
+    restart: unless-stopped
+    command: --default-authentication-plugin=mysql_native_password --max_allowed_packet=256M
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot_password_mastermultitaskerchristchurchhandymanservices-2"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin:latest
+    container_name: mastermultitaskerchristchurchhandymanservices-2_phpmyadmin
+    ports:
+      - "8081:80"
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+      UPLOAD_LIMIT: 100M
+      MAX_EXECUTION_TIME: 300
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - wordpress_network
+    restart: unless-stopped
+
+volumes:
+  wpcli_cache:
+    driver: local
+
+networks:
+  wordpress_network:
+    driver: bridge
+    name: wordpress_network_mastermultitaskerchristchurchhandymanservices-2

@@ -1,0 +1,28 @@
+# Ignore the entire WordPress core folder (1,000s of files)
+wordpress/
+
+# Ignore database files (Very heavy)
+mysql-data/
+
+# Ignore your data/log folders (likely 1,000s of small files)
+facebook-data/
+facebook-data-new/
+logs/
+.ruff_cache/
+
+# Ignore environment/secret files
+.env
+wp-cli.phar
+
+# Keep your Python scripts and Docker files (The '!' means DO NOT ignore)
+!bulk_upload_wp.py
+!docker-compose.yml
+!download_facebook_images.py
+!extract_facebook_images.py
+!facebook_posts_full.json
+!facebook_posts.json
+!process_facebook_data.py
+!upload_all.sh
+!upload_to_wordpress.py
+!upload_wpcli.sh
+!WPP-0.75-MCP-INTEGRATION.md

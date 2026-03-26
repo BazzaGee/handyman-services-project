@@ -1,0 +1,16 @@
+{
+  "business_name": "Master Multi-Tasker - Christchurch Handyman Services",
+  "location": {
+    "address": "Christchurch, New Zealand",
+    "city": "Christchurch",
+    "state": "Canterbury",
+    "zip": "",
+    "country": "New Zealand"
+  },
+  "industry": "Handyman Services",
+  "exact_identifiers": {
+    "phone": "+64 27 4086 199",
+    "owner": "Steve"
+  },
+  "validation_notes": "Qualified Tradesman with Advanced Trade Certificates. 43 years experience. Specializes in small home maintenance jobs that larger contractors won't take. Gold Card Discount available."
+}

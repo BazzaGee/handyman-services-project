@@ -1,0 +1,90 @@
+{
+  "business_name": "Master Multi-Tasker - Christchurch Handyman Services",
+  "review_analysis": {
+    "google_reviews": {
+      "status": "No Google Business Profile found",
+      "review_count": 0,
+      "rating": "N/A",
+      "sentiment": "Unable to analyze - no Google presence",
+      "notes": "Google Business Profile should be created for local SEO and review collection"
+    },
+    "facebook_reviews": {
+      "status": "Page exists but behind login wall",
+      "review_count": "Unable to access",
+      "rating": "Unable to access",
+      "page_likes": 730,
+      "notes": "Facebook page exists with 730 likes but requires authentication to view detailed content"
+    },
+    "neighbourly_engagement": {
+      "status": "Active",
+      "engagement_indicators": {
+        "post_likes": "1-10 likes per post",
+        "post_thanks": "1 thanks on some posts",
+        "replies": "0-4 replies per post",
+        "most_engaged_post": {
+          "title": "Custom bunny fence",
+          "engagement": "10 likes, 1 thanks, 4 replies"
+        }
+      },
+      "sentiment": "Very positive - community engagement is strong",
+      "customer_comments": [
+        "Word-of-mouth recommendations mentioned",
+        "Repeat customers mentioned",
+        "Grateful for support"
+      ]
+    }
+  },
+  "customer_sentiment_analysis": {
+    "overall_sentiment": "Positive",
+    "strengths_mentioned": [
+      "Quality workmanship",
+      "Reliability",
+      "Creative solutions",
+      "Friendly service",
+      "Attention to detail"
+    ],
+    "pain_points_addressed": [
+      "Small jobs that others won't do",
+      "Custom/unique problems",
+      "Post-renovation fixes",
+      "Mobility/safety concerns (rails)"
+    ],
+    "customer_demographics": {
+      "primary": "Homeowners in Christchurch area",
+      "secondary": "Seniors (Gold Card discount)",
+      "locations": ["Northcote", "Redwood", "Mairehau", "Christchurch wider"]
+    }
+  },
+  "recommendations": {
+    "google_business_profile": {
+      "priority": "HIGH",
+      "action": "Create Google Business Profile",
+      "benefits": [
+        "Local SEO optimization",
+        "Review collection platform",
+        "Business hours display",
+        "Map visibility",
+        "Customer photos showcase"
+      ]
+    },
+    "review_collection": {
+      "priority": "MEDIUM",
+      "action": "Systematically collect customer testimonials",
+      "methods": [
+        "Ask satisfied customers for Google reviews",
+        "Create testimonials page on website",
+        "Share before/after photos with customer permission"
+      ]
+    },
+    "social_proof": {
+      "priority": "MEDIUM",
+      "action": "Enhance social media presence",
+      "strategies": [
+        "Post more before/after photos",
+        "Share customer testimonials",
+        "Create video content",
+        "Engage with local community groups"
+      ]
+    }
+  }
+}

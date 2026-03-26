@@ -1,0 +1,158 @@
+{
+  "business_name": "Master Multi-Tasker - Christchurch Handyman Services",
+  "competitor_research": [
+    {
+      "name": "Handyman Christchurch | Handyman Maintenance Services Ltd",
+      "owner": "Simon Bennett",
+      "phone": "027 548 2083",
+      "website": "https://handymanchristchurch.co.nz/",
+      "experience": "23 years",
+      "established": "Serving Canterbury for 23 years",
+      "business_model": "Not a franchise",
+      "target_market": "Businesses and commercial property owners",
+      "specialization": "Building maintenance, commercial properties",
+      "services": [
+        "Window and door maintenance",
+        "Hanging ceiling installation and repair",
+        "Spouting repair",
+        "Sign installation",
+        "Blinds and TV installation",
+        "Garden maintenance",
+        "Tree removal",
+        "Fence, gate, and pergola building",
+        "Shop clear-outs",
+        "Project management",
+        "Roof repair and painting",
+        "Gutter repair and replacement",
+        "Exterior cladding fixing",
+        "Interior repairs",
+        "Earthquake proofing",
+        "Security of racking and shelving"
+      ],
+      "team": "Multiple tradespeople (plumbers, electricians, plasterers, carpet cleaners, concreters, builders, gardeners, lawn mowers, grounds people, roofers)",
+      "positioning": "Not a franchise, commercial focus, one-call solution",
+      "tagline": "HANDY-MAN, HANDY-CAN, HANDY-NOW!",
+      "advantages_vs_target": [
+        "Larger team capacity",
+        "Commercial focus",
+        "Multiple trade specialties",
+        "Established website"
+      ],
+      "disadvantages_vs_target": [
+        "Less experience (23 vs 43 years)",
+        "Commercial focus may not appeal to residential customers wanting personal service",
+        "May not focus on very small jobs"
+      ]
+    },
+    {
+      "name": "Mike's Mowing & Handyman Services",
+      "owner": "Mike Enright",
+      "phone": "027 7884 908",
+      "website": "https://www.christchurchhandyman.co.nz",
+      "location": "Christchurch & Canterbury",
+      "email": "michaeljamesenright@gmail.com",
+      "specialization": "Lawn mowing, gardening, and handyman services",
+      "services": [
+        "Lawn Mowing & Ride-On Services",
+        "Gardening",
+        "Winter Pruning & Trimming",
+        "Winter Cleanups",
+        "Tree Removal",
+        "Hedge Trimming",
+        "Fences & Decks",
+        "Plastering & Painting",
+        "Waterblasting",
+        "Rubbish Removal",
+        "All Handyman Jobs—Inside & Out"
+      ],
+      "business_type": "Locally owned and operated",
+      "insurance": "Fully insured",
+      "positioning": "Property works inside and out",
+      "guarantee": "On time or $20 off first invoice",
+      "advantages_vs_target": [
+        "Guarantee policy",
+        "Lawn and garden focus",
+        "Same day and urgent services"
+      ],
+      "disadvantages_vs_target": [
+        "Less specialized expertise",
+        "Focus on lawn/garden may dilute handyman perception"
+      ]
+    },
+    {
+      "name": "Handyman Group",
+      "phone": "0800 428 400",
+      "business_model": "Franchise",
+      "positioning": "Multiple locations, franchise model",
+      "services": "Comprehensive handyman services",
+      "target_market": "Homeowners across Christchurch region",
+      "coverage": ["Rangiora", "Redwood", "Riccarton", "Cashmere", "Prebbleton", "Christchurch wider"],
+      "advantages_vs_target": [
+        "Multiple handymen available",
+        "Trade qualified staff",
+        "Wider coverage area",
+        "Franchise backing"
+      ],
+      "disadvantages_vs_target": [
+        "Franchise model (less personal)",
+        "May not focus on very small jobs",
+        "Less experienced individual tradespeople"
+      ]
+    },
+    {
+      "name": "City Handyman",
+      "phone": "027 245 5226",
+      "email": "ciey@xtra.co.nz",
+      "address": "33 Kirner Street, Burwood, Christchurch 8011",
+      "specialization": "Complete building renovations, small jobs",
+      "positioning": "Reasonable, dependable, professional",
+      "focus": "Jobs that most craftsmen consider too small to undertake",
+      "advantages_vs_target": [
+        "Physical address",
+        "Email contact",
+        "Focus on small jobs"
+      ],
+      "disadvantages_vs_target": [
+        "Less clear about qualifications/experience",
+        "Less active on social media"
+      ]
+    }
+  ],
+  "market_analysis": {
+    "competitive_landscape": "Moderately competitive with several established players",
+    "market_gaps": [
+      "No one emphasizes 'Qualified Tradesman' credentials as strongly as Steve",
+      "Small jobs specialization is underserved",
+      "Personal one-on-one service is rare (most are franchises or larger operations)"
+    ],
+    "target_competitive_advantages": [
+      "43 years experience (highest in market)",
+      "Qualified Tradesman with Advanced Trade Certificates",
+      "Focus exclusively on small/medium jobs",
+      "Personal service (not a franchise)",
+      "Creative custom solutions",
+      "Community engagement (active on Neighbourly)",
+      "Gold Card discount (senior appeal)"
+    ]
+  },
+  "differentiation_strategy": {
+    "primary_differentiators": [
+      "Qualified Tradesman (not just handyman)",
+      "43 years experience vs competitors' 20-25 years",
+      "Small jobs specialist",
+      "Custom creative solutions"
+    ],
+    "messaging_positioning": [
+      "More than just a handyman - I'm a Qualified Tradesman",
+      "43 years experience you can trust",
+      "Small jobs specialists - the jobs others won't do",
+      "Personal service from Steve, not a franchise"
+    ],
+    "target_audience_focus": [
+      "Homeowners who value expertise and reliability",
+      "People with small jobs (larger contractors won't help)",
+      "Seniors (Gold Card holders)",
+      "Customers needing custom/creative solutions"
+    ]
+  }
+}
