@@ -11,6 +11,8 @@ services:
       WORDPRESS_DB_PASSWORD: wp_password
       WORDPRESS_TABLE_PREFIX: wp_
       WORDPRESS_DEBUG: 1
+      # Disable all external HTTP requests to fix DNS timeout issues
+      WP_HTTP_BLOCK_EXTERNAL: 1
     volumes:
       - ./wordpress:/var/www/html
       - ./php/php.ini:/usr/local/etc/php/conf.d/custom.ini
@@ -36,7 +38,16 @@ services:
     networks:
       - wordpress_network
     restart: unless-stopped
-    command: --default-authentication-plugin=mysql_native_password --max_allowed_packet=256M
+    command: >
+      --default-authentication-plugin=mysql_native_password
+      --max_allowed_packet=256M
+      --innodb_buffer_pool_size=512M
+      --table_open_cache=400
+      --key_buffer_size=128M
+      --innodb_log_file_size=64M
+      --innodb_flush_log_at_trx_commit=2
+      --innodb_flush_method=O_DIRECT
+      --performance-schema=OFF
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot_password_mastermultitaskerchristchurchhandymanservices-2"]
       interval: 10s

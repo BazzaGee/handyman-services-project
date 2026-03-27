@@ -1,0 +1,274 @@
+{
+  "business_info": {
+    "name": "Master Multi Tasker - Christchurch Handyman Services",
+    "slug": "master-multi-tasker-christchurch-handyman-services-2",
+    "phone": "027 4086 199",
+    "owner": "Steve",
+    "experience": "43 years",
+    "credentials": "Qualified Tradesman with Advanced Trade Certificates"
+  },
+  "applicable": true,
+  "rationale": "Service-based local business with multiple locations and service combinations ideal for programmatic SEO",
+  "patterns": [
+    {
+      "id": "location_services",
+      "name": "Location + Service Pages",
+      "description": "Individual pages for each service in each location",
+      "template": "location-service-template",
+      "data_source": "locations_and_services",
+      "page_count": 75,
+      "structure": "/services/{service-slug}/{location-slug}/",
+      "example": "/services/door-repairs/northcote/"
+    },
+    {
+      "id": "service_areas",
+      "name": "Service Area Landing Pages",
+      "description": "Dedicated pages for each suburb with area-specific content",
+      "template": "service-area-template",
+      "data_source": "suburbs",
+      "page_count": 12,
+      "structure": "/service-areas/{location-slug}/",
+      "example": "/service-areas/redwood/"
+    },
+    {
+      "id": "job_types",
+      "name": "Job Type + Variation Pages",
+      "description": "Pages for specific job variations and common problems",
+      "template": "job-type-template",
+      "data_source": "job_database",
+      "page_count": 45,
+      "structure": "/jobs/{job-type}/{variation}/",
+      "example": "/jobs/door-repairs/sticking-interior-doors/"
+    }
+  ],
+  "scalable_keywords": {
+    "location_modifiers": [
+      "christchurch", "northcote", "redwood", "mairehau", "belfast", "papanui",
+      "st albans", "richmond", "avonhead", "burnside", "ilam", "upper riccarton",
+      "hornby", "woolston", "wainoni", "arvon", "heathcote"
+    ],
+    "service_modifiers": [
+      "handyman", "home repairs", "property maintenance", "small jobs",
+      "odd jobs", "general maintenance", "home improvement", "repair services"
+    ],
+    "problem_modifiers": [
+      "fix", "repair", "install", "hang", "assemble", "adjust", "replace",
+      "maintain", "service", "restore", "clean", "seal"
+    ],
+    "item_modifiers": [
+      "doors", "walls", "windows", "shelves", "cabinets", "curtains",
+      "pictures", "mirrors", "decks", "fences", "furniture", "fixtures"
+    ]
+  },
+  "templates": [
+    {
+      "id": "location-service-template",
+      "name": "Location Service Page",
+      "html_structure": "service-location-template.html",
+      "variables": [
+        "{{location_name}}",
+        "{{service_name}}",
+        "{{service_description}}",
+        "{{location_specific_content}}",
+        "{{nearby_landmarks}}",
+        "{{local_testimonials}}"
+      ],
+      "schema_type": "Service",
+      "word_count_target": 800
+    },
+    {
+      "id": "service-area-template",
+      "name": "Service Area Page",
+      "html_structure": "service-area-template.html",
+      "variables": [
+        "{{area_name}}",
+        "{{area_description}}",
+        "{{distance_from_base}}",
+        "{{popular_services_in_area}}",
+        "{{area_landmarks}}",
+        "{{area_demographics}}"
+      ],
+      "schema_type": "LocalBusiness",
+      "word_count_target": 1000
+    },
+    {
+      "id": "job-type-template",
+      "name": "Job Type Page",
+      "html_structure": "job-type-template.html",
+      "variables": [
+        "{{job_type}}",
+        "{{job_variation}}",
+        "{{problem_description}}",
+        "{{solution_description}}",
+        "{{estimated_time}}",
+        "{{tools_required}}"
+      ],
+      "schema_type": "HowTo",
+      "word_count_target": 900
+    }
+  ],
+  "data_sources": {
+    "locations": [
+      {
+        "name": "Northcote",
+        "slug": "northcote",
+        "postcode": "8052",
+        "description": "Northern Christchurch suburb",
+        "landmarks": ["Northcote Shopping Centre", "Northcote Primary School"],
+        "demographics": "Family-friendly suburb with mix of older and newer homes"
+      },
+      {
+        "name": "Redwood",
+        "slug": "redwood",
+        "postcode": "8051",
+        "description": "Northern Christchurch suburb",
+        "landmarks": ["Redwood Park", "Styx Mill Conservation Reserve"],
+        "demographics": "Established residential area with mature trees"
+      },
+      {
+        "name": "Mairehau",
+        "slug": "mairehau",
+        "postcode": "8052",
+        "description": "Central-northern Christchurch suburb",
+        "landmarks": ["Mairehau High School", "Mairehau Park"],
+        "demographics": "Mixed residential with schools and parks"
+      },
+      {
+        "name": "Belfast",
+        "slug": "belfast",
+        "postcode": "8051",
+        "description": "Northern Christchurch suburb",
+        "landmarks": ["Belfast Tavern", "Belfast School"],
+        "demographics": "Suburban area with local amenities"
+      },
+      {
+        "name": "Papanui",
+        "slug": "papanui",
+        "postcode": "8053",
+        "description": "Central-northern Christchurch",
+        "landmarks": ["Northlands Mall", "Papanui Domain"],
+        "demographics": "Major shopping and residential area"
+      },
+      {
+        "name": "St Albans",
+        "slug": "st-albans",
+        "postcode": "8014",
+        "description": "Central Christchurch suburb",
+        "landmarks": ["St Albans Park", "Edgeware Village"],
+        "demographics": "Established residential with village feel"
+      },
+      {
+        "name": "Richmond",
+        "slug": "richmond",
+        "postcode": "8013",
+        "description": "Inner Christchurch suburb",
+        "landmarks": ["Richmond Park", "Shirley Library"],
+        "demographics": "Diverse residential area"
+      },
+      {
+        "name": "Avonhead",
+        "slug": "avonhead",
+        "postcode": "8042",
+        "description": "Western Christchurch suburb",
+        "landmarks": ["Avonhead Mall", "Avonhead Park"],
+        "demographics": "Family-oriented western suburb"
+      },
+      {
+        "name": "Burnside",
+        "slug": "burnside",
+        "postcode": "8053",
+        "description": "North-west Christchurch suburb",
+        "landmarks": ["Burnside High School", "Burnside Park"],
+        "demographics": "Popular residential area"
+      },
+      {
+        "name": "Ilam",
+        "slug": "ilam",
+        "postcode": "8041",
+        "description": "Western Christchurch suburb",
+        "landmarks": ["University of Canterbury", "Ilam Gardens"],
+        "demographics": "University area with student and family housing"
+      },
+      {
+        "name": "Upper Riccarton",
+        "slug": "upper-riccarton",
+        "postcode": "8041",
+        "description": "Western Christchurch",
+        "landmarks": ["Westfield Riccarton", "Riccarton Bush"],
+        "demographics": "Major commercial and residential hub"
+      },
+      {
+        "name": "Hornby",
+        "slug": "hornby",
+        "postcode": "8042",
+        "description": "South-west Christchurch",
+        "landmarks": ["The Hub Hornby", "Hornby Mall"],
+        "demographics": "Growing industrial and residential area"
+      }
+    ],
+    "services": [
+      "door-repairs", "wall-repairs", "painting-touch-ups", "caulking",
+      "silicone-replacement", "curtain-hanging", "picture-hanging", "shelving-installation",
+      "flat-pack-assembly", "furniture-assembly", "deck-staining", "deck-painting",
+      "garden-tidy", "pruning", "window-repairs", "cabinet-installation",
+      "heat-pump-filter-cleaning", "mobility-rails", "garage-shelving", "garage-organization",
+      "clothes-line-installation", "hose-reel-installation", "outdoor-furniture-repair",
+      "sectional-garage-door-insulation", "alloy-joinery-maintenance"
+    ],
+    "job_types": [
+      {
+        "type": "door-repairs",
+        "variations": [
+          "sticking-interior-doors",
+          "door-trimming-carpet",
+          "exterior-door-issues",
+          "door-handle-replacement",
+          "hinge-adjustments"
+        ]
+      },
+      {
+        "type": "wall-repairs",
+        "variations": [
+          "small-holes-nails",
+          "medium-impact-damage",
+          "large-plaster-repairs",
+          "texture-matching",
+          "paint-touch-ups"
+        ]
+      },
+      {
+        "type": "installation",
+        "variations": [
+          "curtain-rails",
+          "floating-shelves",
+          "wall-mounted-tv",
+          "bathroom-accessories",
+          "kitchen-hardware"
+        ]
+      }
+    ]
+  },
+  "internal_linking": {
+    "hub_pages": ["/services/", "/service-areas/", "/jobs/"],
+    "spoke_pattern": "Each programmatic page links to hub and related spokes",
+    "minimum_links_per_page": 5,
+    "maximum_links_per_page": 12
+  },
+  "optimization_rules": {
+    "title_tag": "{Service} in {Location} | Master Multi Tasker | 027 4086 199",
+    "meta_description": "Professional {service} in {location}. 43 years experience, qualified tradesman. Free quotes! Call Steve: 027 4086 199",
+    "h1": "{Service} in {Location}",
+    "h2_minimum": 3,
+    "word_count_minimum": 600,
+    "word_count_target": 800,
+    "image_minimum": 1,
+    "schema_required": ["Service", "LocalBusiness", "BreadcrumbList"]
+  },
+  "generation_status": {
+    "pages_created": 0,
+    "pages_target": 132,
+    "last_updated": null,
+    "generation_date": "2026-03-27T00:00:00Z",
+    "created_by": "WPP-2.0-SEO-Process"
+  }
+}

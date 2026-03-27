@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{service_name}} in {{location_name}} | Master Multi Tasker | 027 4086 199</title>
+    <meta name="description" content="Professional {{service_name}} in {{location_name}}. 43 years experience, qualified tradesman. Free quotes! Call Steve: 027 4086 199">
+    <meta name="keywords" content="{{service_name}} {{location_name}}, handyman {{location_name}}, {{service_name}} christchurch">
+    <link rel="canonical" href="{{canonical_url}}">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "{{service_name}} in {{location_name}}",
+        "provider": {
+            "@type": "LocalBusiness",
+            "name": "Master Multi Tasker - Christchurch Handyman Services",
+            "image": "{{business_image}}",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Rosefield Lane",
+                "addressLocality": "Northcote",
+                "addressRegion": "Canterbury",
+                "postalCode": "8052",
+                "addressCountry": "NZ"
+            },
+            "telephone": "+64 27 4086 199",
+            "url": "{{business_url}}",
+            "priceRange": "$$"
+        },
+        "areaServed": {
+            "@type": "City",
+            "name": "{{location_name}}",
+            "containedInPlace": {
+                "@type": "State",
+                "name": "Canterbury"
+            }
+        },
+        "description": "{{service_description}}",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "NZD",
+            "description": "Free quotes available"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "{{home_url}}"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "{{services_url}}"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "{{service_name}}",
+                "item": "{{service_url}}"
+            },
+            {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "{{location_name}}",
+                "item": "{{current_url}}"
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="Breadcrumb">
+        <ol>
+            <li><a href="{{home_url}}">Home</a></li>
+            <li><a href="{{services_url}}">Services</a></li>
+            <li><a href="{{service_url}}">{{service_name}}</a></li>
+            <li aria-current="page">{{location_name}}</li>
+        </ol>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>{{service_name}} in {{location_name}}</h1>
+            <p class="subtitle">Professional {{service_name}} by a Qualified Tradesman with 43 years experience</p>
+            <div class="cta-buttons">
+                <a href="tel:+64274086199" class="btn-primary">Call Steve: 027 4086 199</a>
+                <a href="{{contact_url}}" class="btn-secondary">Get Free Quote</a>
+            </div>
+        </section>
+
+        <!-- Service Description -->
+        <section class="service-overview">
+            <h2>Expert {{service_name}} Services in {{location_name}}</h2>
+            <p>{{service_description}}</p>
+            <p>{{location_specific_content}}</p>
+            
+            <div class="location-context">
+                <h3>Serving {{location_name}} and Surrounding Areas</h3>
+                <p>Located near {{nearby_landmarks}}, we provide prompt and reliable {{service_name}} services to residents throughout {{location_name}}. Our local knowledge ensures we understand the specific needs of homes in this area.</p>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-choose-us">
+            <h2>Why {{location_name}} Residents Choose Master Multi Tasker</h2>
+            <ul>
+                <li><strong>43 Years Experience:</strong> Qualified Tradesman with Advanced Trade Certificates</li>
+                <li><strong>Local Expert:</strong> Based in Northcote, serving {{location_name}} and surrounding suburbs</li>
+                <li><strong>Small Jobs Welcome:</strong> Specialising in the jobs others won't take</li>
+                <li><strong>Free Quotes:</strong> No-obligation quotes for all work</li>
+                <li><strong>Gold Card Discount:</strong> Special rates for seniors</li>
+                <li><strong>Quality Guaranteed:</strong> Word of mouth reputation built on trust</li>
+            </ul>
+        </section>
+
+        <!-- Services Include -->
+        <section class="services-include">
+            <h2>Our {{service_name}} Services Include:</h2>
+            <ul>
+                {{service_bullet_points}}
+            </ul>
+        </section>
+
+        <!-- Local Testimonials -->
+        <section class="testimonials">
+            <h2>What {{location_name}} Customers Say</h2>
+            <blockquote>
+                <p>{{local_testimonial_1}}</p>
+                <footer>- {{testimonial_author_1}}, {{location_name}}</footer>
+            </blockquote>
+            <blockquote>
+                <p>{{local_testimonial_2}}</p>
+                <footer>- {{testimonial_author_2}}, {{location_name}}</footer>
+            </blockquote>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process">
+            <h2>How It Works</h2>
+            <ol>
+                <li><strong>Contact Us:</strong> Call or text 027 4086 199</li>
+                <li><strong>Free Quote:</strong> We'll assess the job and provide a quote</li>
+                <li><strong>Schedule:</strong> Book a time that works for you</li>
+                <li><strong>Completion:</strong> Quality work completed on time</li>
+                <li><strong>Payment:</strong> Pay only when satisfied</li>
+            </ol>
+        </section>
+
+        <!-- Related Services -->
+        <section class="related-services">
+            <h2>Related Services in {{location_name}}</h2>
+            <ul>
+                {{related_service_links}}
+            </ul>
+        </section>
+
+        <!-- Service Areas -->
+        <section class="service-areas">
+            <h2>Areas We Serve Near {{location_name}}</h2>
+            <p>We provide {{service_name}} services throughout Christchurch including:</p>
+            <ul>
+                {{nearby_area_links}}
+            </ul>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq">
+            <h2>Frequently Asked Questions</h2>
+            <details>
+                <summary>How quickly can you come to {{location_name}}?</summary>
+                <p>We aim to respond to all inquiries within 24 hours. For urgent repairs, we can often provide same-day or next-day service in {{location_name}} and surrounding areas.</p>
+            </details>
+            <details>
+                <summary>Do you offer free quotes in {{location_name}}?</summary>
+                <p>Yes! We provide free, no-obligation quotes for all jobs in {{location_name}}. Simply call or text 027 4086 199 to arrange an assessment.</p>
+            </details>
+            <details>
+                <summary>What areas of {{location_name}} do you cover?</summary>
+                <p>We cover all areas of {{location_name}} and surrounding suburbs including {{nearby_areas_list}}.</p>
+            </details>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h2>Ready for Expert {{service_name}} in {{location_name}}?</h2>
+            <p>Don't let those small jobs pile up. Get them done right by a qualified tradesman with 43 years experience.</p>
+            <div class="cta-buttons">
+                <a href="tel:+64274086199" class="btn-primary btn-large">Call Now: 027 4086 199</a>
+                <a href="{{contact_url}}" class="btn-secondary btn-large">Request Free Quote</a>
+            </div>
+            <p class="guarantee">Free Quotes • Gold Card Discount • Quality Guaranteed</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3>Contact Master Multi Tasker</h3>
+                <p>Phone: <a href="tel:+64274086199">027 4086 199</a></p>
+                <p>Location: Rosefield Lane, Northcote, Christchurch</p>
+                <p>Service Area: Christchurch and surrounding suburbs</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="{{home_url}}">Home</a></li>
+                    <li><a href="{{services_url}}">Services</a></li>
+                    <li><a href="{{about_url}}">About</a></li>
+                    <li><a href="{{testimonials_url}}">Testimonials</a></li>
+                    <li><a href="{{contact_url}}">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Master Multi Tasker - Christchurch Handyman Services. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

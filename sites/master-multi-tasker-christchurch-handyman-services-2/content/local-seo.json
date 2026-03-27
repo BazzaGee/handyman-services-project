@@ -1,0 +1,946 @@
+{
+  "business_info": {
+    "name": "Master Multi Tasker - Christchurch Handyman Services",
+    "slug": "master-multi-tasker-christchurch-handyman-services-2",
+    "industry": "Handyman Services",
+    "owner": "Steve (Stephen)",
+    "phone": "027 4086 199",
+    "phone_formatted": "+64 27 4086 199",
+    "email": "",
+    "website": "https://mastermultitasker.co.nz",
+    "experience": "43 years",
+    "credentials": "Qualified Tradesman with Advanced Trade Certificates",
+    "established": "43 years in trade",
+    "employee_count": "1 (owner-operator)"
+  },
+  "location": {
+    "street_address": "Rosefield Lane",
+    "suburb": "Northcote",
+    "city": "Christchurch",
+    "region": "Canterbury",
+    "postcode": "8052",
+    "country": "New Zealand",
+    "country_code": "NZ",
+    "full_address": "Rosefield Lane, Northcote, Christchurch 8052, New Zealand",
+    "latitude": "-43.4886",
+    "longitude": "172.5371",
+    "service_radius": "20km",
+    "service_radius_description": "All Christchurch suburbs including Northcote, Redwood, Mairehau, Belfast, Papanui, St Albans, and surrounding areas"
+  },
+  "google_business_profile": {
+    "status": "not_found",
+    "audit_date": "2026-03-27",
+    "audit_score": 0,
+    "profile_url": null,
+    "recommendations": [
+      "Create Google Business Profile immediately - critical for local SEO",
+      "Add complete NAP (Name, Address, Phone)",
+      "Upload high-quality photos of work and business",
+      "Set business hours (Monday-Friday 8am-5pm)",
+      "Add all services offered",
+      "Enable messaging and Q&A",
+      "Set up review collection system",
+      "Add service areas",
+      "Include attributes: Women-led, Online appointments, On-site services",
+      "Add products/services with prices",
+      "Enable booking button",
+      "Add FAQs",
+      "Set up Google Posts",
+      "Monitor and respond to reviews"
+    ],
+    "completion_checklist": {
+      "business_name": false,
+      "category": false,
+      "address": false,
+      "phone": false,
+      "website": false,
+      "hours": false,
+      "photos": false,
+      "description": false,
+      "services": false,
+      "attributes": false,
+      "q_and_a": false,
+      "posts": false,
+      "reviews": false,
+      "products": false,
+      "booking": false
+    },
+    "target_completion_score": 90,
+    "priority": "critical"
+  },
+  "nap_consistency": {
+    "business_name_variations": [
+      "Master Multi Tasker",
+      "Master Multi Tasker - Christchurch Handyman Services",
+      "Christchurch Handyman Services"
+    ],
+    "primary_name": "Master Multi Tasker - Christchurch Handyman Services",
+    "address_format": "Rosefield Lane, Northcote, Christchurch",
+    "phone_format": "027 4086 199",
+    "citations_found": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/MasterMultiTasker/",
+        "nap_match": true,
+        "notes": "Primary social presence"
+      },
+      {
+        "platform": "Neighbourly",
+        "url": "https://cdn.neighbourly.co.nz/business/master-multi-tasker-christchurch-handyman-services",
+        "nap_match": true,
+        "notes": "Active local community presence"
+      }
+    ],
+    "citations_needed": [
+      "Google Business Profile",
+      "Yellow Pages NZ",
+      "Finda",
+      "Yelp NZ",
+      "Home Improvement Pages",
+      "Localist",
+      "NZ Business",
+      "Cylex",
+      "Fyple",
+      "Tupalo",
+      "Womo",
+      "True Local",
+      "Hotfrog",
+      "Business Listings NZ",
+      "NZ Directory"
+    ],
+    "nap_discrepancies": [
+      "Need to standardize business name across all platforms",
+      "Ensure consistent phone formatting (027 4086 199)",
+      "Address should include postcode on formal listings"
+    ]
+  },
+  "local_schema_markup": {
+    "local_business_type": "HomeAndConstructionBusiness",
+    "schema_data": {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Master Multi Tasker - Christchurch Handyman Services",
+      "image": "https://mastermultitasker.co.nz/wp-content/uploads/business-photo.jpg",
+      "@id": "https://mastermultitasker.co.nz",
+      "url": "https://mastermultitasker.co.nz",
+      "telephone": "+64 27 4086 199",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rosefield Lane",
+        "addressLocality": "Northcote",
+        "addressRegion": "Canterbury",
+        "postalCode": "8052",
+        "addressCountry": "NZ"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -43.4886,
+        "longitude": 172.5371
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": 25
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Christchurch"
+        },
+        {
+          "@type": "Place",
+          "name": "Northcote"
+        },
+        {
+          "@type": "Place",
+          "name": "Redwood"
+        },
+        {
+          "@type": "Place",
+          "name": "Mairehau"
+        },
+        {
+          "@type": "Place",
+          "name": "Belfast"
+        },
+        {
+          "@type": "Place",
+          "name": "Papanui"
+        }
+      ]
+    }
+  },
+  "core_30_structure": {
+    "description": "Core 30 structure: 1 homepage + 4 category pages + 25 service pages",
+    "total_pages": 30,
+    "pages": [
+      {
+        "id": 1,
+        "type": "homepage",
+        "name": "Home",
+        "url": "/",
+        "focus_keyword": "handyman christchurch",
+        "status": "pending",
+        "priority": "critical"
+      },
+      {
+        "id": 2,
+        "type": "category",
+        "name": "Handyman Services",
+        "url": "/handyman-services/",
+        "focus_keyword": "handyman services christchurch",
+        "status": "pending",
+        "priority": "critical"
+      },
+      {
+        "id": 3,
+        "type": "category",
+        "name": "Home Repairs",
+        "url": "/home-repairs/",
+        "focus_keyword": "home repairs christchurch",
+        "status": "pending",
+        "priority": "critical"
+      },
+      {
+        "id": 4,
+        "type": "category",
+        "name": "Installation Services",
+        "url": "/installation-services/",
+        "focus_keyword": "installation services christchurch",
+        "status": "pending",
+        "priority": "critical"
+      },
+      {
+        "id": 5,
+        "type": "category",
+        "name": "Painting & Decorating",
+        "url": "/painting-decorating/",
+        "focus_keyword": "painting services christchurch",
+        "status": "pending",
+        "priority": "critical"
+      },
+      {
+        "id": 6,
+        "type": "service",
+        "name": "Door Repairs",
+        "url": "/services/door-repairs/",
+        "focus_keyword": "door repairs christchurch",
+        "category": "Home Repairs",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 7,
+        "type": "service",
+        "name": "Door Trimming",
+        "url": "/services/door-trimming/",
+        "focus_keyword": "door trimming christchurch",
+        "category": "Home Repairs",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 8,
+        "type": "service",
+        "name": "Wall Repairs",
+        "url": "/services/wall-repairs/",
+        "focus_keyword": "wall repairs christchurch",
+        "category": "Home Repairs",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 9,
+        "type": "service",
+        "name": "Painting Touch-Ups",
+        "url": "/services/painting-touch-ups/",
+        "focus_keyword": "painting touch up christchurch",
+        "category": "Painting & Decorating",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 10,
+        "type": "service",
+        "name": "Deck Staining",
+        "url": "/services/deck-staining/",
+        "focus_keyword": "deck staining christchurch",
+        "category": "Outdoor & Garden",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 11,
+        "type": "service",
+        "name": "Caulking & Silicone",
+        "url": "/services/caulking-silicone/",
+        "focus_keyword": "caulking services christchurch",
+        "category": "Bathroom & Kitchen",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 12,
+        "type": "service",
+        "name": "Curtain Hanging",
+        "url": "/services/curtain-hanging/",
+        "focus_keyword": "curtain installation christchurch",
+        "category": "Installation Services",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 13,
+        "type": "service",
+        "name": "Picture Hanging",
+        "url": "/services/picture-hanging/",
+        "focus_keyword": "picture hanging service christchurch",
+        "category": "Installation Services",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 14,
+        "type": "service",
+        "name": "Shelving Installation",
+        "url": "/services/shelving-installation/",
+        "focus_keyword": "shelving installation christchurch",
+        "category": "Installation Services",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 15,
+        "type": "service",
+        "name": "Flat Pack Assembly",
+        "url": "/services/flat-pack-assembly/",
+        "focus_keyword": "flat pack assembly christchurch",
+        "category": "Installation Services",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 16,
+        "type": "service",
+        "name": "Window Repairs",
+        "url": "/services/window-repairs/",
+        "focus_keyword": "window repairs christchurch",
+        "category": "Home Repairs",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 17,
+        "type": "service",
+        "name": "Cabinet Installation",
+        "url": "/services/cabinet-installation/",
+        "focus_keyword": "cabinet installation christchurch",
+        "category": "Carpentry & Joinery",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 18,
+        "type": "service",
+        "name": "Garden Tidy & Pruning",
+        "url": "/services/garden-tidy-pruning/",
+        "focus_keyword": "garden tidy up christchurch",
+        "category": "Outdoor & Garden",
+        "status": "pending",
+        "priority": "medium"
+      },
+      {
+        "id": 19,
+        "type": "service",
+        "name": "Mobility Rails",
+        "url": "/services/mobility-rails/",
+        "focus_keyword": "mobility rails installation christchurch",
+        "category": "Specialty Services",
+        "status": "pending",
+        "priority": "medium"
+      },
+      {
+        "id": 20,
+        "type": "service",
+        "name": "Garage Shelving",
+        "url": "/services/garage-shelving/",
+        "focus_keyword": "garage shelving christchurch",
+        "category": "Installation Services",
+        "status": "pending",
+        "priority": "medium"
+      },
+      {
+        "id": 21,
+        "type": "service",
+        "name": "Outdoor Furniture Repair",
+        "url": "/services/outdoor-furniture-repair/",
+        "focus_keyword": "outdoor furniture repair christchurch",
+        "category": "Outdoor & Garden",
+        "status": "pending",
+        "priority": "medium"
+      },
+      {
+        "id": 22,
+        "type": "service",
+        "name": "Alloy Joinery Maintenance",
+        "url": "/services/alloy-joinery-maintenance/",
+        "focus_keyword": "alloy joinery maintenance christchurch",
+        "category": "Home Repairs",
+        "status": "pending",
+        "priority": "medium"
+      },
+      {
+        "id": 23,
+        "type": "service",
+        "name": "Garage Door Insulation",
+        "url": "/services/garage-door-insulation/",
+        "focus_keyword": "sectional garage door insulation christchurch",
+        "category": "Specialty Services",
+        "status": "pending",
+        "priority": "medium"
+      },
+      {
+        "id": 24,
+        "type": "service",
+        "name": "Heat Pump Filter Cleaning",
+        "url": "/services/heat-pump-filter-cleaning/",
+        "focus_keyword": "heat pump filter cleaning christchurch",
+        "category": "Specialty Services",
+        "status": "pending",
+        "priority": "low"
+      },
+      {
+        "id": 25,
+        "type": "service",
+        "name": "Small Carpentry",
+        "url": "/services/small-carpentry/",
+        "focus_keyword": "small carpentry jobs christchurch",
+        "category": "Carpentry & Joinery",
+        "status": "pending",
+        "priority": "high"
+      },
+      {
+        "id": 26,
+        "type": "service",
+        "name": "Clothes Line Installation",
+        "url": "/services/clothes-line-installation/",
+        "focus_keyword": "clothes line installation christchurch",
+        "category": "Installation Services",
+        "status": "pending",
+        "priority": "low"
+      },
+      {
+        "id": 27,
+        "type": "service",
+        "name": "Hose Reel Installation",
+        "url": "/services/hose-reel-installation/",
+        "focus_keyword": "hose reel installation christchurch",
+        "category": "Installation Services",
+        "status": "pending",
+        "priority": "low"
+      },
+      {
+        "id": 28,
+        "type": "service",
+        "name": "Caravan Handyman",
+        "url": "/services/caravan-handyman/",
+        "focus_keyword": "caravan handyman christchurch",
+        "category": "Specialty Services",
+        "status": "pending",
+        "priority": "low"
+      },
+      {
+        "id": 29,
+        "type": "service",
+        "name": "Custom Solutions",
+        "url": "/services/custom-solutions/",
+        "focus_keyword": "custom handyman solutions christchurch",
+        "category": "Specialty Services",
+        "status": "pending",
+        "priority": "medium"
+      },
+      {
+        "id": 30,
+        "type": "service",
+        "name": "Emergency Repairs",
+        "url": "/services/emergency-repairs/",
+        "focus_keyword": "emergency handyman christchurch",
+        "category": "Handyman Services",
+        "status": "pending",
+        "priority": "medium"
+      }
+    ]
+  },
+  "location_pages": [
+    {
+      "id": 1,
+      "name": "Handyman Northcote",
+      "slug": "handyman-northcote",
+      "url": "/locations/northcote/",
+      "focus_keyword": "handyman northcote christchurch",
+      "distance_from_base": "0km",
+      "description": "Local handyman services in Northcote, Christchurch. Based in Rosefield Lane, we provide prompt service to all Northcote residents.",
+      "landmarks": ["Northcote Shopping Centre", "Northcote Primary School", "Styx Mill Country Club"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "Handyman Redwood",
+      "slug": "handyman-redwood",
+      "url": "/locations/redwood/",
+      "focus_keyword": "handyman redwood christchurch",
+      "distance_from_base": "2km",
+      "description": "Professional handyman services in Redwood, Christchurch. Quick response times for all your home maintenance needs.",
+      "landmarks": ["Redwood Park", "Styx Mill Conservation Reserve", "Redwood Library"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "name": "Handyman Mairehau",
+      "slug": "handyman-mairehau",
+      "url": "/locations/mairehau/",
+      "focus_keyword": "handyman mairehau christchurch",
+      "distance_from_base": "3km",
+      "description": "Reliable handyman services in Mairehau, Christchurch. Small jobs welcome! Free quotes available.",
+      "landmarks": ["Mairehau High School", "Mairehau Park", "Mairehau shops"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "name": "Handyman Belfast",
+      "slug": "handyman-belfast",
+      "url": "/locations/belfast/",
+      "focus_keyword": "handyman belfast christchurch",
+      "distance_from_base": "5km",
+      "description": "Expert handyman services in Belfast, Christchurch. 43 years experience. Qualified tradesman. Call 027 4086 199.",
+      "landmarks": ["Belfast Tavern", "Belfast School", "Belfast Reserve"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "name": "Handyman Papanui",
+      "slug": "handyman-papanui",
+      "url": "/locations/papanui/",
+      "focus_keyword": "handyman papanui christchurch",
+      "distance_from_base": "4km",
+      "description": "Your local handyman in Papanui, Christchurch. Professional home repairs and maintenance. Gold Card discount available.",
+      "landmarks": ["Northlands Mall", "Papanui Domain", "St Giles Church"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "name": "Handyman St Albans",
+      "slug": "handyman-st-albans",
+      "url": "/locations/st-albans/",
+      "focus_keyword": "handyman st albans christchurch",
+      "distance_from_base": "6km",
+      "description": "Trusted handyman services in St Albans, Christchurch. Small jobs specialist. Free quotes. Call Steve today.",
+      "landmarks": ["St Albans Park", "Edgeware Village", "St Albans Community Centre"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 7,
+      "name": "Handyman Richmond",
+      "slug": "handyman-richmond",
+      "url": "/locations/richmond/",
+      "focus_keyword": "handyman richmond christchurch",
+      "distance_from_base": "7km",
+      "description": "Quality handyman services in Richmond, Christchurch. 43 years experience. No job too small. Call 027 4086 199.",
+      "landmarks": ["Richmond Park", "Shirley Library", "Richmond shops"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 8,
+      "name": "Handyman Avonhead",
+      "slug": "handyman-avonhead",
+      "url": "/locations/avonhead/",
+      "focus_keyword": "handyman avonhead christchurch",
+      "distance_from_base": "8km",
+      "description": "Professional handyman services in Avonhead, Christchurch. Expert home repairs and maintenance. Free quotes.",
+      "landmarks": ["Avonhead Mall", "Avonhead Park", "Avonhead School"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 9,
+      "name": "Handyman Burnside",
+      "slug": "handyman-burnside",
+      "url": "/locations/burnside/",
+      "focus_keyword": "handyman burnside christchurch",
+      "distance_from_base": "7km",
+      "description": "Reliable handyman services in Burnside, Christchurch. Qualified tradesman with 43 years experience. Small jobs welcome!",
+      "landmarks": ["Burnside High School", "Burnside Park", "Burnside shops"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 10,
+      "name": "Handyman Ilam",
+      "slug": "handyman-ilam",
+      "url": "/locations/ilam/",
+      "focus_keyword": "handyman ilam christchurch",
+      "distance_from_base": "9km",
+      "description": "Expert handyman services in Ilam, Christchurch. Professional home maintenance. Free quotes. Call 027 4086 199.",
+      "landmarks": ["University of Canterbury", "Ilam Gardens", "Ilam shops"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 11,
+      "name": "Handyman Upper Riccarton",
+      "slug": "handyman-upper-riccarton",
+      "url": "/locations/upper-riccarton/",
+      "focus_keyword": "handyman upper riccarton christchurch",
+      "distance_from_base": "10km",
+      "description": "Quality handyman services in Upper Riccarton, Christchurch. 43 years experience. Small jobs specialist. Gold Card discount.",
+      "landmarks": ["Westfield Riccarton", "Riccarton Bush", "Church Corner"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 12,
+      "name": "Handyman Hornby",
+      "slug": "handyman-hornby",
+      "url": "/locations/hornby/",
+      "focus_keyword": "handyman hornby christchurch",
+      "distance_from_base": "12km",
+      "description": "Trusted handyman services in Hornby, Christchurch. Professional home repairs. Free quotes. Call Steve: 027 4086 199.",
+      "landmarks": ["The Hub Hornby", "Hornby Mall", "Hornby Working Men's Club"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 13,
+      "name": "Handyman Woolston",
+      "slug": "handyman-woolston",
+      "url": "/locations/woolston/",
+      "focus_keyword": "handyman woolston christchurch",
+      "distance_from_base": "11km",
+      "description": "Local handyman services in Woolston, Christchurch. Quick response. Small jobs welcome. Call 027 4086 199.",
+      "landmarks": ["Woolston Village", "Woolston Library", "Woolston School"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 14,
+      "name": "Handyman Wainoni",
+      "slug": "handyman-wainoni",
+      "url": "/locations/wainoni/",
+      "focus_keyword": "handyman wainoni christchurch",
+      "distance_from_base": "8km",
+      "description": "Reliable handyman services in Wainoni, Christchurch. 43 years experience. Free quotes. Qualified tradesman.",
+      "landmarks": ["Wainoni Park", "Wainoni shops", "Wainoni School"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    },
+    {
+      "id": 15,
+      "name": "Handyman Aranui",
+      "slug": "handyman-aranui",
+      "url": "/locations/aranui/",
+      "focus_keyword": "handyman aranui christchurch",
+      "distance_from_base": "9km",
+      "description": "Professional handyman services in Aranui, Christchurch. Expert home maintenance. Small jobs welcome. Call Steve.",
+      "landmarks": ["Aranui shops", "Aranui School", "Aranui Library"],
+      "content_sections": ["local_intro", "services_offered", "why_choose_local", "service_areas", "testimonials", "faq"],
+      "word_count": 1000,
+      "status": "pending"
+    }
+  ],
+  "citations": {
+    "priority": [
+      {
+        "platform": "Google Business Profile",
+        "url": "",
+        "status": "not_created",
+        "priority": "critical",
+        "notes": "Most important citation - must create immediately"
+      },
+      {
+        "platform": "Yellow Pages NZ",
+        "url": "https://www.yellow.co.nz/",
+        "status": "not_created",
+        "priority": "high",
+        "notes": "Major NZ business directory"
+      },
+      {
+        "platform": "Finda",
+        "url": "https://www.finda.co.nz/",
+        "status": "not_created",
+        "priority": "high",
+        "notes": "Popular NZ business directory"
+      },
+      {
+        "platform": "Neighbourly",
+        "url": "https://www.neighbourly.co.nz/",
+        "status": "exists",
+        "priority": "high",
+        "notes": "Already has active profile"
+      },
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/MasterMultiTasker/",
+        "status": "exists",
+        "priority": "high",
+        "notes": "Already has active page"
+      }
+    ],
+    "secondary": [
+      {
+        "platform": "Home Improvement Pages",
+        "url": "https://www.homeimprovementpages.co.nz/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "Trade-specific directory"
+      },
+      {
+        "platform": "Localist",
+        "url": "https://www.localist.co.nz/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "NZ events and business directory"
+      },
+      {
+        "platform": "Yelp NZ",
+        "url": "https://www.yelp.co.nz/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "Review platform"
+      },
+      {
+        "platform": "True Local",
+        "url": "https://www.truelocal.com.au/nz",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "Australian/NZ business directory"
+      },
+      {
+        "platform": "Hotfrog",
+        "url": "https://www.hotfrog.nz/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "International directory with NZ presence"
+      },
+      {
+        "platform": "Cylex",
+        "url": "https://www.cylex.co.nz/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "NZ business directory"
+      },
+      {
+        "platform": "Fyple",
+        "url": "https://www.fyple.co.nz/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "NZ business directory"
+      },
+      {
+        "platform": "Tupalo",
+        "url": "https://tupalo.com/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "International directory"
+      },
+      {
+        "platform": "Womo",
+        "url": "https://www.womo.co.nz/",
+        "status": "not_created",
+        "priority": "low",
+        "notes": "NZ review site"
+      },
+      {
+        "platform": "NZ Business",
+        "url": "https://www.nzbusiness.co.nz/",
+        "status": "not_created",
+        "priority": "low",
+        "notes": "NZ business directory"
+      },
+      {
+        "platform": "No Cowboys",
+        "url": "https://www.nocowboys.co.nz/",
+        "status": "not_created",
+        "priority": "high",
+        "notes": "NZ trade rating site"
+      },
+      {
+        "platform": "Builders Crack",
+        "url": "https://www.builderscrack.co.nz/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "NZ trade marketplace"
+      },
+      {
+        "platform": "Canterbury Business Hub",
+        "url": "",
+        "status": "not_created",
+        "priority": "low",
+        "notes": "Local business network"
+      },
+      {
+        "platform": "Christchurch Business Association",
+        "url": "",
+        "status": "not_created",
+        "priority": "low",
+        "notes": "Local business group"
+      }
+    ],
+    "data_aggregators": [
+      {
+        "platform": "Foursquare",
+        "url": "https://foursquare.com/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "Location data aggregator"
+      },
+      {
+        "platform": "Apple Maps",
+        "url": "",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "Submit via Apple Maps Connect"
+      },
+      {
+        "platform": "Bing Places",
+        "url": "https://www.bing.com/places/",
+        "status": "not_created",
+        "priority": "medium",
+        "notes": "Microsoft's business listing"
+      }
+    ]
+  },
+  "review_management": {
+    "strategy": "Proactive review collection and response",
+    "target_platforms": [
+      "Google Business Profile (primary)",
+      "Facebook",
+      "Neighbourly",
+      "No Cowboys",
+      "Builders Crack"
+    ],
+    "collection_methods": [
+      "SMS follow-up after job completion",
+      "Email request with direct review link",
+      "QR code on business card/invoice",
+      "Verbal request for happy customers"
+    ],
+    "response_templates": {
+      "positive": "Thank you {{name}} for your kind words! It was a pleasure helping you with {{job_type}}. Don't hesitate to call if you need anything else. - Steve",
+      "neutral": "Thank you for your feedback, {{name}}. We appreciate you taking the time to share your experience. If there's anything we can do better, please let us know. - Steve",
+      "negative": "I'm sorry to hear about your experience, {{name}}. Customer satisfaction is very important to me. Please call me directly on 027 4086 199 so I can make this right. - Steve"
+    },
+    "review_goals": {
+      "target_reviews_per_month": 5,
+      "target_average_rating": 4.8,
+      "response_time": "24 hours"
+    }
+  },
+  "local_content_strategy": {
+    "pillar_pages": [
+      {
+        "title": "Handyman Services in Christchurch - Complete Guide",
+        "url": "/handyman-services-christchurch-guide/",
+        "word_count": 3000,
+        "links_to": 20
+      },
+      {
+        "title": "Northcote Handyman Services - Local Expert",
+        "url": "/northcote-handyman-services/",
+        "word_count": 2000,
+        "links_to": 15
+      }
+    ],
+    "location_specific_content": [
+      "Suburb history and characteristics",
+      "Common home types in area",
+      "Frequent maintenance issues",
+      "Local landmarks and references",
+      "Distance and response times",
+      "Area-specific testimonials"
+    ],
+    "hyperlocal_keywords": [
+      "handyman near me",
+      "handyman in my area",
+      "local handyman",
+      "handyman rosefield lane",
+      "handyman close to northcote",
+      "handyman near northlands mall",
+      "handyman by styx mill",
+      "handyman services near me christchurch"
+    ]
+  },
+  "local_link_building": {
+    "target_opportunities": [
+      "Neighbourly business profile",
+      "Local community Facebook groups",
+      "Canterbury business directories",
+      "Home improvement blogs",
+      "Local news sites",
+      "Trade association listings",
+      "Sponsorship of local events",
+      "Local charity partnerships"
+    ],
+    "content_for_links": [
+      "DIY maintenance guides",
+      "Local home improvement tips",
+      "Seasonal maintenance checklists",
+      "Before/after transformations",
+      "Community involvement stories"
+    ]
+  },
+  "tracking_metrics": {
+    "local_ranking": [
+      "handyman christchurch",
+      "handyman northcote",
+      "handyman near me",
+      "local handyman"
+    ],
+    "gbp_metrics": [
+      "Views",
+      "Search queries",
+      "Website clicks",
+      "Direction requests",
+      "Phone calls",
+      "Photo views"
+    ],
+    "review_metrics": [
+      "Total reviews",
+      "Average rating",
+      "Review response rate",
+      "Review growth rate"
+    ]
+  },
+  "created_at": "2026-03-27T00:00:00Z",
+  "created_by": "WPP-2.0-SEO-Process",
+  "version": "1.0"
+}

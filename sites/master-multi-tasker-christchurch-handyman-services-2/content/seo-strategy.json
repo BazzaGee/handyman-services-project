@@ -1,0 +1,1269 @@
+{
+  "business_info": {
+    "name": "Master Multi Tasker - Christchurch Handyman Services",
+    "slug": "master-multi-tasker-christchurch-handyman-services-2",
+    "industry": "Handyman Services",
+    "location": {
+      "city": "Christchurch",
+      "region": "Canterbury",
+      "country": "New Zealand",
+      "address": "Rosefield Lane, Northcote, Christchurch"
+    },
+    "owner": "Steve (Stephen)",
+    "phone": "027 4086 199",
+    "experience": "43 years",
+    "credentials": "Qualified Tradesman with Advanced Trade Certificates"
+  },
+  "permalink_structure": "/%category%/%postname%/",
+  "seo_goals": [
+    "Rank #1-3 for 'handyman christchurch' and related terms",
+    "Generate 50+ qualified leads per month within 6 months",
+    "Build local authority in Christchurch handyman services",
+    "Establish topical authority across all home maintenance services",
+    "Capture long-tail keywords for specific services"
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Handyman Services",
+      "slug": "handyman-services",
+      "description": "General handyman services for home maintenance and repairs in Christchurch",
+      "parent": 0,
+      "meta_title": "Handyman Services Christchurch | Master Multi Tasker",
+      "meta_description": "Professional handyman services in Christchurch. 43 years experience, qualified tradesman. Small jobs welcome! Call Steve: 027 4086 199"
+    },
+    {
+      "id": 2,
+      "name": "Home Repairs",
+      "slug": "home-repairs",
+      "description": "Expert home repair services including doors, walls, fixtures, and more",
+      "parent": 0,
+      "meta_title": "Home Repairs Christchurch | Qualified Tradesman",
+      "meta_description": "Quality home repairs in Christchurch. Door repairs, wall fixes, fixture installation. Free quotes! Call 027 4086 199"
+    },
+    {
+      "id": 3,
+      "name": "Painting & Decorating",
+      "slug": "painting-decorating",
+      "description": "Interior and exterior painting, touch-ups, and decorative services",
+      "parent": 0,
+      "meta_title": "Painting Services Christchurch | Interior & Exterior",
+      "meta_description": "Professional painting services in Christchurch. Touch-ups, feature walls, exterior painting. 43 years experience! Call 027 4086 199"
+    },
+    {
+      "id": 4,
+      "name": "Carpentry & Joinery",
+      "slug": "carpentry-joinery",
+      "description": "Custom carpentry, cabinetry installation, and woodwork services",
+      "parent": 0,
+      "meta_title": "Carpentry Services Christchurch | Custom Woodwork",
+      "meta_description": "Expert carpentry and joinery in Christchurch. Custom solutions, cabinetry, shelving. Qualified tradesman! Call 027 4086 199"
+    },
+    {
+      "id": 5,
+      "name": "Installation Services",
+      "slug": "installation-services",
+      "description": "Professional installation of fixtures, fittings, and household items",
+      "parent": 0,
+      "meta_title": "Installation Services Christchurch | Fixtures & Fittings",
+      "meta_description": "Expert installation services in Christchurch. Curtains, shelving, fixtures, and more. Call Steve: 027 4086 199"
+    },
+    {
+      "id": 6,
+      "name": "Outdoor & Garden",
+      "slug": "outdoor-garden",
+      "description": "Outdoor maintenance, garden work, deck care, and exterior services",
+      "parent": 0,
+      "meta_title": "Outdoor Maintenance Christchurch | Garden & Deck Care",
+      "meta_description": "Outdoor and garden services in Christchurch. Deck staining, pruning, fence repairs. Free quotes! Call 027 4086 199"
+    },
+    {
+      "id": 7,
+      "name": "Bathroom & Kitchen",
+      "slug": "bathroom-kitchen",
+      "description": "Bathroom and kitchen maintenance, repairs, and upgrades",
+      "parent": 0,
+      "meta_title": "Bathroom & Kitchen Services Christchurch | Maintenance",
+      "meta_description": "Bathroom and kitchen services in Christchurch. Caulking, silicone, cabinet installation. Call 027 4086 199"
+    },
+    {
+      "id": 8,
+      "name": "Specialty Services",
+      "slug": "specialty-services",
+      "description": "Unique and custom handyman solutions for challenging jobs",
+      "parent": 0,
+      "meta_title": "Specialty Handyman Services Christchurch | Custom Solutions",
+      "meta_description": "Custom handyman solutions in Christchurch. No job too unusual! Creative problem-solving. Call Steve: 027 4086 199"
+    }
+  ],
+  "tags": [
+    {"name": "Christchurch Handyman", "slug": "christchurch-handyman"},
+    {"name": "Northcote", "slug": "northcote"},
+    {"name": "Redwood", "slug": "redwood"},
+    {"name": "Mairehau", "slug": "mairehau"},
+    {"name": "Door Repairs", "slug": "door-repairs"},
+    {"name": "Wall Repairs", "slug": "wall-repairs"},
+    {"name": "Painting", "slug": "painting"},
+    {"name": "Caulking", "slug": "caulking"},
+    {"name": "Silicone", "slug": "silicone"},
+    {"name": "Curtain Hanging", "slug": "curtain-hanging"},
+    {"name": "Picture Hanging", "slug": "picture-hanging"},
+    {"name": "Shelving", "slug": "shelving"},
+    {"name": "Flat Pack Assembly", "slug": "flat-pack-assembly"},
+    {"name": "Deck Staining", "slug": "deck-staining"},
+    {"name": "Garden Tidy", "slug": "garden-tidy"},
+    {"name": "Window Repairs", "slug": "window-repairs"},
+    {"name": "Cabinet Installation", "slug": "cabinet-installation"},
+    {"name": "Heat Pump", "slug": "heat-pump"},
+    {"name": "Gold Card Discount", "slug": "gold-card-discount"},
+    {"name": "Small Jobs", "slug": "small-jobs"},
+    {"name": "Qualified Tradesman", "slug": "qualified-tradesman"},
+    {"name": "Home Maintenance", "slug": "home-maintenance"},
+    {"name": "Emergency Repairs", "slug": "emergency-repairs"},
+    {"name": "Free Quotes", "slug": "free-quotes"},
+    {"name": "Garage Organization", "slug": "garage-organization"},
+    {"name": "Furniture Assembly", "slug": "furniture-assembly"},
+    {"name": "Outdoor Furniture", "slug": "outdoor-furniture"},
+    {"name": "Bathroom Repairs", "slug": "bathroom-repairs"},
+    {"name": "Kitchen Repairs", "slug": "kitchen-repairs"},
+    {"name": "Senior Discount", "slug": "senior-discount"},
+    {"name": "Caravan Repairs", "slug": "caravan-repairs"},
+    {"name": "Mobility Rails", "slug": "mobility-rails"},
+    {"name": "Custom Solutions", "slug": "custom-solutions"},
+    {"name": "43 Years Experience", "slug": "43-years-experience"},
+    {"name": "Local Business", "slug": "local-business"},
+    {"name": "Word of Mouth", "slug": "word-of-mouth"}
+  ],
+  "keywords": {
+    "primary": [
+      {"keyword": "handyman christchurch", "search_volume": "high", "competition": "medium", "priority": 1},
+      {"keyword": "christchurch handyman", "search_volume": "high", "competition": "medium", "priority": 1},
+      {"keyword": "handyman services christchurch", "search_volume": "high", "competition": "medium", "priority": 1},
+      {"keyword": "local handyman christchurch", "search_volume": "medium", "competition": "medium", "priority": 2},
+      {"keyword": "home handyman christchurch", "search_volume": "medium", "competition": "medium", "priority": 2},
+      {"keyword": "handyman northcote christchurch", "search_volume": "medium", "competition": "low", "priority": 2},
+      {"keyword": "qualified tradesman christchurch", "search_volume": "medium", "competition": "medium", "priority": 2},
+      {"keyword": "handyman for small jobs christchurch", "search_volume": "medium", "competition": "low", "priority": 3},
+      {"keyword": "best handyman christchurch", "search_volume": "medium", "competition": "medium", "priority": 3},
+      {"keyword": "affordable handyman christchurch", "search_volume": "medium", "competition": "medium", "priority": 3}
+    ],
+    "secondary": [
+      {"keyword": "home repairs christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "home maintenance christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "door repairs christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "wall repairs christchurch", "search_volume": "medium", "competition": "low"},
+      {"keyword": "painting services christchurch", "search_volume": "medium", "competition": "high"},
+      {"keyword": "painting repairs christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "caulking services christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "silicone replacement christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "curtain installation christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "picture hanging service christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "shelving installation christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "flat pack assembly christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "ikea assembly christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "furniture assembly christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "deck staining christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "deck painting christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "garden tidy up christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "pruning services christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "window repairs christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "cabinet installation christchurch", "search_volume": "medium", "competition": "medium"}
+    ],
+    "long_tail": [
+      {"keyword": "handyman for small jobs northcote christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "door trimming after new carpet christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "hanging heavy mirrors christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "installing garage shelving christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "outdoor furniture repair christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "fixing sticking doors christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "replacing window catches christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "heat pump filter cleaning christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "installing mobility rails christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "clothes line installation christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "hose reel installation christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "caravan handyman repairs christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "sectional garage door insulation christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "alloy joinery maintenance christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "senior discount handyman christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "gold card discount handyman christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "free quotes handyman christchurch", "search_volume": "medium", "competition": "medium"},
+      {"keyword": "trustworthy handyman christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "experienced handyman christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "local home handyman christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "reliable handyman northcote", "search_volume": "low", "competition": "low"},
+      {"keyword": "handyman services redwood christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "handyman mairehau christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "bathroom caulking replacement christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "kitchen silicone replacement christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "custom handyman solutions christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "odd jobs handyman christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "small carpentry jobs christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "touch up painting christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "general maintenance christchurch", "search_volume": "low", "competition": "low"},
+      {"keyword": "handyman near me christchurch", "search_volume": "high", "competition": "high"}
+    ]
+  },
+  "competitor_analysis": [
+    {
+      "name": "Handyman Christchurch | Handyman Maintenance Services Ltd",
+      "owner": "Simon Bennett",
+      "phone": "027 548 2083",
+      "experience": "23 years",
+      "specialty": "Building maintenance for businesses and commercial property owners",
+      "positioning": "Not a franchise, commercial focus, team of tradespeople",
+      "url": "https://handymanchristchurch.co.nz/",
+      "strengths": ["Commercial focus", "Team of tradespeople", "23 years experience"],
+      "weaknesses": ["Does not focus on small residential jobs", "Corporate approach"],
+      "threat_level": "medium"
+    },
+    {
+      "name": "Mike's Mowing & Handyman Services",
+      "owner": "Mike Enright",
+      "phone": "027 7884 908",
+      "specialty": "Lawn mowing, gardening, handyman jobs",
+      "positioning": "Property works inside and out",
+      "strengths": ["Combined mowing and handyman", "One-stop shop"],
+      "weaknesses": ["Jack of all trades", "Not specialized"],
+      "threat_level": "low"
+    },
+    {
+      "name": "Handyman Group",
+      "phone": "0800 428 400",
+      "positioning": "Franchise model, multiple handymen, trade qualified",
+      "strengths": ["Franchise network", "Multiple handymen", "Brand recognition"],
+      "weaknesses": ["Franchise fees", "Inconsistent quality", "Not personal service"],
+      "threat_level": "medium"
+    },
+    {
+      "name": "City Handyman",
+      "phone": "027 245 5226",
+      "specialty": "Complete building renovations, small jobs",
+      "strengths": ["Takes on renovations", "Small jobs accepted"],
+      "weaknesses": ["Focus on larger projects", "Less experienced"],
+      "threat_level": "low"
+    }
+  ],
+  "differentiation_strategy": {
+    "unique_value_proposition": "Qualified Tradesman with 43 years experience who specializes in the small jobs that larger contractors won't take",
+    "key_differentiators": [
+      "43 years experience (vs 23 for main competitor)",
+      "Qualified Tradesman with Advanced Trade Certificates",
+      "Focus on small jobs others won't do",
+      "Personal one-on-one service (not a franchise)",
+      "Creative custom solutions",
+      "Gold Card discount for seniors",
+      "Free quotes",
+      "Local Northcote business"
+    ],
+    "positioning_statement": "More than just a handyman - a Qualified Tradesman with advanced certificates and 43 years experience"
+  },
+  "content_calendar": [
+    {
+      "id": 1,
+      "title": "10 Small Home Repairs You Shouldn't Put Off",
+      "slug": "10-small-home-repairs-you-shouldnt-put-off",
+      "category": "Handyman Services",
+      "tags": ["home repairs", "small jobs", "maintenance tips"],
+      "target_keyword": "small home repairs christchurch",
+      "word_count": 1200,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Why small repairs matter",
+        "Section 1: Door repairs and adjustments",
+        "Section 2: Wall damage and touch-ups",
+        "Section 3: Fixture tightening and adjustments",
+        "Section 4: Caulking and sealing",
+        "Section 5: Painting touch-ups",
+        "Conclusion: When to call a professional"
+      ],
+      "cta": "Ready to tackle your small repairs? Get a free quote today!"
+    },
+    {
+      "id": 2,
+      "title": "Door Trimming for New Carpet: What You Need to Know",
+      "slug": "door-trimming-new-carpet-guide",
+      "category": "Home Repairs",
+      "tags": ["door repairs", "carpet installation", "home improvement"],
+      "target_keyword": "door trimming after new carpet christchurch",
+      "word_count": 1000,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Why doors need trimming after carpet",
+        "Section 1: How to assess if trimming is needed",
+        "Section 2: Tools required for door trimming",
+        "Section 3: DIY vs professional trimming",
+        "Section 4: Common mistakes to avoid",
+        "Conclusion: Professional door trimming service"
+      ],
+      "cta": "Need your doors trimmed after new carpet? Call Steve for expert service!"
+    },
+    {
+      "id": 3,
+      "title": "The Complete Guide to Caulking and Silicone Replacement",
+      "slug": "complete-guide-caulking-silicone-replacement",
+      "category": "Bathroom & Kitchen",
+      "tags": ["caulking", "silicone", "bathroom repairs", "kitchen repairs"],
+      "target_keyword": "caulking services christchurch",
+      "word_count": 1500,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Importance of proper caulking",
+        "Section 1: Signs your caulking needs replacement",
+        "Section 2: Types of caulk and silicone",
+        "Section 3: DIY caulking guide",
+        "Section 4: When to hire a professional",
+        "Section 5: Maintenance tips",
+        "Conclusion: Professional caulking service"
+      ],
+      "cta": "Need caulking replaced? Get a perfect finish with professional service!"
+    },
+    {
+      "id": 4,
+      "title": "How to Choose the Right Handyman in Christchurch",
+      "slug": "how-to-choose-handyman-christchurch",
+      "category": "Handyman Services",
+      "tags": ["christchurch handyman", "hiring tips", "qualified tradesman"],
+      "target_keyword": "how to choose a handyman christchurch",
+      "word_count": 1400,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Finding a reliable handyman",
+        "Section 1: Check qualifications and experience",
+        "Section 2: Ask about specialties",
+        "Section 3: Verify insurance and guarantees",
+        "Section 4: Read reviews and testimonials",
+        "Section 5: Get multiple quotes",
+        "Conclusion: Why experience matters"
+      ],
+      "cta": "Looking for a qualified handyman? Call Steve with 43 years experience!"
+    },
+    {
+      "id": 5,
+      "title": "Curtain and Blind Installation: DIY vs Professional",
+      "slug": "curtain-blind-installation-diy-vs-professional",
+      "category": "Installation Services",
+      "tags": ["curtain hanging", "blind installation", "home improvement"],
+      "target_keyword": "curtain installation christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Importance of proper installation",
+        "Section 1: Types of curtains and blinds",
+        "Section 2: Tools needed for installation",
+        "Section 3: DIY installation guide",
+        "Section 4: Benefits of professional installation",
+        "Section 5: Cost comparison",
+        "Conclusion: Making the right choice"
+      ],
+      "cta": "Need curtains or blinds installed? Get it done right the first time!"
+    },
+    {
+      "id": 6,
+      "title": "Deck Staining and Maintenance: A Homeowner's Guide",
+      "slug": "deck-staining-maintenance-guide",
+      "category": "Outdoor & Garden",
+      "tags": ["deck staining", "deck maintenance", "outdoor care"],
+      "target_keyword": "deck staining christchurch",
+      "word_count": 1300,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Protecting your deck investment",
+        "Section 1: When to stain your deck",
+        "Section 2: Choosing the right stain",
+        "Section 3: Preparation steps",
+        "Section 4: Application techniques",
+        "Section 5: Maintenance schedule",
+        "Conclusion: Professional vs DIY"
+      ],
+      "cta": "Ready to restore your deck? Get expert staining service!"
+    },
+    {
+      "id": 7,
+      "title": "Flat Pack Furniture Assembly Tips and Tricks",
+      "slug": "flat-pack-furniture-assembly-tips",
+      "category": "Installation Services",
+      "tags": ["flat pack assembly", "ikea assembly", "furniture assembly"],
+      "target_keyword": "flat pack assembly christchurch",
+      "word_count": 1100,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: The flat pack challenge",
+        "Section 1: Tools you'll need",
+        "Section 2: Reading the instructions",
+        "Section 3: Assembly step-by-step",
+        "Section 4: Common mistakes to avoid",
+        "Section 5: When to call a professional",
+        "Conclusion: Time-saving tips"
+      ],
+      "cta": "Don't wrestle with flat packs! Get professional assembly service."
+    },
+    {
+      "id": 8,
+      "title": "Why Experience Matters: 43 Years of Handyman Wisdom",
+      "slug": "why-experience-matters-handyman-wisdom",
+      "category": "Handyman Services",
+      "tags": ["43 years experience", "qualified tradesman", "expertise"],
+      "target_keyword": "experienced handyman christchurch",
+      "word_count": 1000,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Steve's journey",
+        "Section 1: Lessons from 43 years",
+        "Section 2: Common DIY mistakes",
+        "Section 3: The value of Advanced Trade Certificates",
+        "Section 4: Customer stories",
+        "Conclusion: Trust experience"
+      ],
+      "cta": "Trust 43 years of experience. Call Steve for your project!"
+    },
+    {
+      "id": 9,
+      "title": "Picture and Mirror Hanging: Getting It Right",
+      "slug": "picture-mirror-hanging-guide",
+      "category": "Installation Services",
+      "tags": ["picture hanging", "mirror installation", "wall fixtures"],
+      "target_keyword": "picture hanging service christchurch",
+      "word_count": 1000,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Art deserves proper display",
+        "Section 1: Finding studs and safe mounting",
+        "Section 2: Tools and hardware needed",
+        "Section 3: Height and placement tips",
+        "Section 4: Heavy mirror considerations",
+        "Section 5: Gallery wall layouts",
+        "Conclusion: Professional hanging service"
+      ],
+      "cta": "Have artwork to hang? Get secure, level installation guaranteed!"
+    },
+    {
+      "id": 10,
+      "title": "Wall Repairs: From Small Holes to Large Damage",
+      "slug": "wall-repairs-guide-christchurch",
+      "category": "Home Repairs",
+      "tags": ["wall repairs", "plastering", "home maintenance"],
+      "target_keyword": "wall repairs christchurch",
+      "word_count": 1400,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Common wall damage types",
+        "Section 1: Small hole repairs (nails, screws)",
+        "Section 2: Medium damage (impact holes)",
+        "Section 3: Large repairs (plasterboard replacement)",
+        "Section 4: Texture matching",
+        "Section 5: Painting after repairs",
+        "Conclusion: Professional wall repair service"
+      ],
+      "cta": "Damaged walls? Get flawless repairs that blend perfectly!"
+    },
+    {
+      "id": 11,
+      "title": "Garage Organization Ideas That Actually Work",
+      "slug": "garage-organization-ideas",
+      "category": "Installation Services",
+      "tags": ["garage shelving", "organization", "storage solutions"],
+      "target_keyword": "garage organization christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Reclaim your garage space",
+        "Section 1: Decluttering strategy",
+        "Section 2: Shelving options and installation",
+        "Section 3: Wall storage systems",
+        "Section 4: Overhead storage",
+        "Section 5: Maintenance tips",
+        "Conclusion: Custom garage solutions"
+      ],
+      "cta": "Ready to organize your garage? Get custom shelving installed!"
+    },
+    {
+      "id": 12,
+      "title": "Mobility Rails and Safety Installations for Seniors",
+      "slug": "mobility-rails-safety-installations",
+      "category": "Specialty Services",
+      "tags": ["mobility rails", "senior safety", "accessibility"],
+      "target_keyword": "mobility rails installation christchurch",
+      "word_count": 1300,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Home safety for seniors",
+        "Section 1: Types of mobility rails",
+        "Section 2: Best locations for installation",
+        "Section 3: Height and placement guidelines",
+        "Section 4: Other safety modifications",
+        "Section 5: Gold Card discount explained",
+        "Conclusion: Making homes safer"
+      ],
+      "cta": "Making your home safer? Ask about our Gold Card discount!"
+    },
+    {
+      "id": 13,
+      "title": "The Benefits of Hiring a Local Handyman vs Franchise",
+      "slug": "local-handyman-vs-franchise-benefits",
+      "category": "Handyman Services",
+      "tags": ["local business", "franchise comparison", "christchurch"],
+      "target_keyword": "local handyman vs franchise christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: The local advantage",
+        "Section 1: Personalized service",
+        "Section 2: Community connection",
+        "Section 3: Flexibility and customization",
+        "Section 4: Supporting local economy",
+        "Section 5: Accountability and reputation",
+        "Conclusion: Why locals choose local"
+      ],
+      "cta": "Support local business! Get personalized service from Steve."
+    },
+    {
+      "id": 14,
+      "title": "Painting Touch-Ups: When to DIY and When to Call a Pro",
+      "slug": "painting-touch-ups-diy-vs-pro",
+      "category": "Painting & Decorating",
+      "tags": ["painting touch-ups", "paint matching", "home maintenance"],
+      "target_keyword": "painting touch up christchurch",
+      "word_count": 1100,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: The challenge of touch-ups",
+        "Section 1: Assessing the damage",
+        "Section 2: Paint matching techniques",
+        "Section 3: DIY touch-up guide",
+        "Section 4: When professional help is needed",
+        "Section 5: Preventing future damage",
+        "Conclusion: Perfect finish guarantee"
+      ],
+      "cta": "Need perfect paint matching? Get invisible repairs guaranteed!"
+    },
+    {
+      "id": 15,
+      "title": "Outdoor Furniture Care and Repair Guide",
+      "slug": "outdoor-furniture-care-repair",
+      "category": "Outdoor & Garden",
+      "tags": ["outdoor furniture", "furniture repair", "garden maintenance"],
+      "target_keyword": "outdoor furniture repair christchurch",
+      "word_count": 1200,
+      "priority": "low",
+      "content_outline": [
+        "Introduction: Extending outdoor furniture life",
+        "Section 1: Wood furniture care",
+        "Section 2: Metal furniture maintenance",
+        "Section 3: Common repairs needed",
+        "Section 4: Storage and protection",
+        "Section 5: Restoration vs replacement",
+        "Conclusion: Professional restoration service"
+      ],
+      "cta": "Furniture need TLC? Get it restored instead of replaced!"
+    },
+    {
+      "id": 16,
+      "title": "Fixing Sticking Doors: Causes and Solutions",
+      "slug": "fixing-sticking-doors-causes-solutions",
+      "category": "Home Repairs",
+      "tags": ["door repairs", "sticking doors", "home maintenance"],
+      "target_keyword": "fixing sticking doors christchurch",
+      "word_count": 1100,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Why doors stick",
+        "Section 1: Common causes (humidity, settling, paint)",
+        "Section 2: Quick fixes you can try",
+        "Section 3: When to plane or trim",
+        "Section 4: Hinge adjustments",
+        "Section 5: Frame repairs",
+        "Conclusion: Professional door service"
+      ],
+      "cta": "Tired of sticking doors? Get smooth operation guaranteed!"
+    },
+    {
+      "id": 17,
+      "title": "Kitchen and Bathroom Cabinet Installation Guide",
+      "slug": "kitchen-bathroom-cabinet-installation",
+      "category": "Carpentry & Joinery",
+      "tags": ["cabinet installation", "kitchen renovations", "bathroom"],
+      "target_keyword": "cabinet installation christchurch",
+      "word_count": 1300,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Cabinet installation basics",
+        "Section 1: Planning and measurements",
+        "Section 2: Tools required",
+        "Section 3: Wall cabinet installation",
+        "Section 4: Base cabinet installation",
+        "Section 5: Adjustment and alignment",
+        "Conclusion: Professional installation benefits"
+      ],
+      "cta": "New cabinets to install? Get level, secure, perfect results!"
+    },
+    {
+      "id": 18,
+      "title": "Garden Tidy and Pruning: Seasonal Maintenance Tips",
+      "slug": "garden-tidy-pruning-seasonal-tips",
+      "category": "Outdoor & Garden",
+      "tags": ["garden tidy", "pruning", "seasonal maintenance"],
+      "target_keyword": "garden tidy up christchurch",
+      "word_count": 1200,
+      "priority": "low",
+      "content_outline": [
+        "Introduction: Year-round garden care",
+        "Section 1: Spring tasks",
+        "Section 2: Summer maintenance",
+        "Section 3: Autumn preparation",
+        "Section 4: Winter care",
+        "Section 5: Tool maintenance",
+        "Conclusion: Professional garden services"
+      ],
+      "cta": "Garden getting out of control? Get a professional tidy up!"
+    },
+    {
+      "id": 19,
+      "title": "Window Maintenance: Catches, Locks, and Repairs",
+      "slug": "window-maintenance-catches-locks",
+      "category": "Home Repairs",
+      "tags": ["window repairs", "window catches", "home security"],
+      "target_keyword": "window repairs christchurch",
+      "word_count": 1100,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Keeping windows functional",
+        "Section 1: Common window problems",
+        "Section 2: Catch replacement guide",
+        "Section 3: Lock repairs and upgrades",
+        "Section 4: Seal and weatherstrip maintenance",
+        "Section 5: Security considerations",
+        "Conclusion: Window repair service"
+      ],
+      "cta": "Windows not working right? Get them fixed today!"
+    },
+    {
+      "id": 20,
+      "title": "Heat Pump Maintenance: Filter Cleaning and Care",
+      "slug": "heat-pump-maintenance-filter-cleaning",
+      "category": "Specialty Services",
+      "tags": ["heat pump", "filter cleaning", "maintenance"],
+      "target_keyword": "heat pump filter cleaning christchurch",
+      "word_count": 1000,
+      "priority": "low",
+      "content_outline": [
+        "Introduction: Importance of heat pump maintenance",
+        "Section 1: How often to clean filters",
+        "Section 2: DIY filter cleaning guide",
+        "Section 3: Professional deep cleaning",
+        "Section 4: Other maintenance tasks",
+        "Section 5: Energy efficiency benefits",
+        "Conclusion: Maintenance service available"
+      ],
+      "cta": "Heat pump due for cleaning? Get it running efficiently again!"
+    },
+    {
+      "id": 21,
+      "title": "Custom Solutions: When Standard Fixes Don't Work",
+      "slug": "custom-solutions-thinking-outside-box",
+      "category": "Specialty Services",
+      "tags": ["custom solutions", "creative repairs", "unique problems"],
+      "target_keyword": "custom handyman solutions christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: No job too unusual",
+        "Section 1: Examples of custom solutions",
+        "Section 2: The problem-solving process",
+        "Section 3: Tools and techniques",
+        "Section 4: Client collaboration",
+        "Section 5: Satisfaction guarantee",
+        "Conclusion: Bring us your challenges"
+      ],
+      "cta": "Have an unusual problem? Let's find a creative solution!"
+    },
+    {
+      "id": 22,
+      "title": "Alloy Joinery Maintenance for Christchurch Homes",
+      "slug": "alloy-joinery-maintenance-christchurch",
+      "category": "Home Repairs",
+      "tags": ["alloy joinery", "window maintenance", "door maintenance"],
+      "target_keyword": "alloy joinery maintenance christchurch",
+      "word_count": 1100,
+      "priority": "low",
+      "content_outline": [
+        "Introduction: Alloy joinery in NZ homes",
+        "Section 1: Common issues",
+        "Section 2: Cleaning and maintenance",
+        "Section 3: Hardware adjustments",
+        "Section 4: Seal replacement",
+        "Section 5: When to call a professional",
+        "Conclusion: Joinery maintenance service"
+      ],
+      "cta": "Alloy windows or doors need attention? Get expert care!"
+    },
+    {
+      "id": 23,
+      "title": "Sectional Garage Door Insulation Benefits",
+      "slug": "sectional-garage-door-insulation-benefits",
+      "category": "Specialty Services",
+      "tags": ["garage door insulation", "energy efficiency", "home improvement"],
+      "target_keyword": "sectional garage door insulation christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Why insulate your garage door",
+        "Section 1: Energy efficiency benefits",
+        "Section 2: Types of insulation",
+        "Section 3: Installation process",
+        "Section 4: Cost vs savings",
+        "Section 5: Other garage improvements",
+        "Conclusion: Insulation installation service"
+      ],
+      "cta": "Want a warmer garage? Get professional insulation installed!"
+    },
+    {
+      "id": 24,
+      "title": "The True Cost of DIY vs Professional Handyman Services",
+      "slug": "diy-vs-professional-handyman-costs",
+      "category": "Handyman Services",
+      "tags": ["diy", "professional services", "cost comparison"],
+      "target_keyword": "professional handyman vs diy christchurch",
+      "word_count": 1300,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: The DIY temptation",
+        "Section 1: Hidden costs of DIY",
+        "Section 2: Time value consideration",
+        "Section 3: Quality and warranty",
+        "Section 4: When DIY makes sense",
+        "Section 5: When to hire a pro",
+        "Conclusion: Get it done right"
+      ],
+      "cta": "Save time and stress. Get professional results guaranteed!"
+    },
+    {
+      "id": 25,
+      "title": "Caravan and Motorhome Handyman Services",
+      "slug": "caravan-motorhome-handyman-services",
+      "category": "Specialty Services",
+      "tags": ["caravan repairs", "motorhome", "rv maintenance"],
+      "target_keyword": "caravan handyman christchurch",
+      "word_count": 1100,
+      "priority": "low",
+      "content_outline": [
+        "Introduction: RV maintenance needs",
+        "Section 1: Common caravan repairs",
+        "Section 2: Interior modifications",
+        "Section 3: Exterior maintenance",
+        "Section 4: Storage solutions",
+        "Section 5: Pre-trip checks",
+        "Conclusion: Mobile service available"
+      ],
+      "cta": "Caravan need some TLC? Get mobile handyman service!"
+    },
+    {
+      "id": 26,
+      "title": "Understanding the Gold Card Discount for Seniors",
+      "slug": "gold-card-discount-seniors-explained",
+      "category": "Handyman Services",
+      "tags": ["gold card", "senior discount", "seniors"],
+      "target_keyword": "gold card discount handyman christchurch",
+      "word_count": 1000,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Supporting seniors",
+        "Section 1: What is the Gold Card?",
+        "Section 2: How the discount works",
+        "Section 3: Services included",
+        "Section 4: Safety modifications for seniors",
+        "Section 5: Booking with discount",
+        "Conclusion: Senior-friendly service"
+      ],
+      "cta": "Have a Gold Card? Ask about your discount when booking!"
+    },
+    {
+      "id": 27,
+      "title": "Home Maintenance Checklist for Christchurch Homeowners",
+      "slug": "home-maintenance-checklist-christchurch",
+      "category": "Handyman Services",
+      "tags": ["home maintenance", "checklist", "seasonal"],
+      "target_keyword": "home maintenance checklist christchurch",
+      "word_count": 1400,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Preventative maintenance importance",
+        "Section 1: Monthly tasks",
+        "Section 2: Quarterly tasks",
+        "Section 3: Bi-annual tasks",
+        "Section 4: Annual tasks",
+        "Section 5: Seasonal considerations",
+        "Conclusion: Maintenance service available"
+      ],
+      "cta": "Overwhelmed by maintenance? Get help with your checklist!"
+    },
+    {
+      "id": 28,
+      "title": "Clothes Line and Outdoor Fixture Installation",
+      "slug": "clothes-line-outdoor-fixture-installation",
+      "category": "Installation Services",
+      "tags": ["clothes line", "outdoor fixtures", "installation"],
+      "target_keyword": "clothes line installation christchurch",
+      "word_count": 1000,
+      "priority": "low",
+      "content_outline": [
+        "Introduction: Outdoor convenience",
+        "Section 1: Types of clothes lines",
+        "Section 2: Installation requirements",
+        "Section 3: Placement considerations",
+        "Section 4: Other outdoor fixtures",
+        "Section 5: Weather protection",
+        "Conclusion: Installation service"
+      ],
+      "cta": "Need a clothes line installed? Get secure, proper installation!"
+    },
+    {
+      "id": 29,
+      "title": "What Makes a Qualified Tradesman Different from a Handyman?",
+      "slug": "qualified-tradesman-vs-handyman-difference",
+      "category": "Handyman Services",
+      "tags": ["qualified tradesman", "certificates", "professional"],
+      "target_keyword": "qualified tradesman christchurch",
+      "word_count": 1200,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: The qualification difference",
+        "Section 1: Advanced Trade Certificates explained",
+        "Section 2: Training and apprenticeship",
+        "Section 3: Insurance and liability",
+        "Section 4: Quality guarantees",
+        "Section 5: Why it matters for your home",
+        "Conclusion: Choose qualified"
+      ],
+      "cta": "Want qualified work? Choose a certified tradesman!"
+    },
+    {
+      "id": 30,
+      "title": "5 Signs It's Time to Call a Handyman",
+      "slug": "5-signs-time-to-call-handyman",
+      "category": "Handyman Services",
+      "tags": ["when to call", "home repairs", "maintenance"],
+      "target_keyword": "when to call a handyman christchurch",
+      "word_count": 1000,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Recognizing the signs",
+        "Section 1: The to-do list keeps growing",
+        "Section 2: Repairs getting worse",
+        "Section 3: DIY attempts failed",
+        "Section 4: Safety concerns",
+        "Section 5: Time constraints",
+        "Conclusion: Free quotes available"
+      ],
+      "cta": "Seeing these signs? Get a free quote and get it done!"
+    },
+    {
+      "id": 31,
+      "title": "Bathroom Renovations on a Budget: Small Changes, Big Impact",
+      "slug": "bathroom-renovations-budget-small-changes",
+      "category": "Bathroom & Kitchen",
+      "tags": ["bathroom renovations", "budget", "small changes"],
+      "target_keyword": "budget bathroom renovations christchurch",
+      "word_count": 1300,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Refresh without full renovation",
+        "Section 1: Caulking and silicone replacement",
+        "Section 2: Fixture updates",
+        "Section 3: Cabinet hardware",
+        "Section 4: Mirror and accessories",
+        "Section 5: Paint and touch-ups",
+        "Conclusion: Budget-friendly updates"
+      ],
+      "cta": "Want a bathroom refresh? Get affordable upgrade options!"
+    },
+    {
+      "id": 32,
+      "title": "Preparing Your Home for Sale: Essential Repairs",
+      "slug": "preparing-home-for-sale-essential-repairs",
+      "category": "Handyman Services",
+      "tags": ["home sale", "pre-sale repairs", "home staging"],
+      "target_keyword": "pre-sale home repairs christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: First impressions matter",
+        "Section 1: Quick fixes with big impact",
+        "Section 2: Door and window repairs",
+        "Section 3: Wall touch-ups",
+        "Section 4: Fixture tightening",
+        "Section 5: Exterior improvements",
+        "Conclusion: Pre-sale service package"
+      ],
+      "cta": "Selling your home? Get it market-ready with essential repairs!"
+    },
+    {
+      "id": 33,
+      "title": "How to Get a Free Quote and What to Expect",
+      "slug": "how-to-get-free-quote-what-to-expect",
+      "category": "Handyman Services",
+      "tags": ["free quotes", "pricing", "booking"],
+      "target_keyword": "free quotes handyman christchurch",
+      "word_count": 1100,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: No-obligation quotes",
+        "Section 1: How to request a quote",
+        "Section 2: Information to provide",
+        "Section 3: What happens next",
+        "Section 4: Pricing transparency",
+        "Section 5: Scheduling the work",
+        "Conclusion: Get your free quote today"
+      ],
+      "cta": "Ready to get started? Call or text for your free quote!"
+    },
+    {
+      "id": 34,
+      "title": "Customer Stories: Real Jobs, Real Results",
+      "slug": "customer-stories-real-jobs-results",
+      "category": "Handyman Services",
+      "tags": ["testimonials", "customer stories", "results"],
+      "target_keyword": "handyman reviews christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Word of mouth reputation",
+        "Section 1: The door trimming story",
+        "Section 2: The custom bunny fence",
+        "Section 3: The bathroom transformation",
+        "Section 4: The garage organization",
+        "Section 5: The wall repair miracle",
+        "Conclusion: Your story could be next"
+      ],
+      "cta": "Join our satisfied customers! Book your job today!"
+    },
+    {
+      "id": 35,
+      "title": "Emergency Repairs: What Constitutes a Handyman Emergency?",
+      "slug": "emergency-repairs-handyman-guide",
+      "category": "Handyman Services",
+      "tags": ["emergency repairs", "urgent", "same day"],
+      "target_keyword": "emergency handyman christchurch",
+      "word_count": 1000,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Defining emergencies",
+        "Section 1: True emergencies vs urgent",
+        "Section 2: Security issues",
+        "Section 3: Water damage risks",
+        "Section 4: Safety hazards",
+        "Section 5: Response times",
+        "Conclusion: Emergency contact info"
+      ],
+      "cta": "Have an urgent repair? Call now for priority service!"
+    },
+    {
+      "id": 36,
+      "title": "The Importance of Word of Mouth in Finding a Trustworthy Handyman",
+      "slug": "word-of-mouth-finding-trustworthy-handyman",
+      "category": "Handyman Services",
+      "tags": ["word of mouth", "trust", "recommendations"],
+      "target_keyword": "trustworthy handyman christchurch",
+      "word_count": 1100,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Why recommendations matter",
+        "Section 1: The power of local reputation",
+        "Section 2: Questions to ask references",
+        "Section 3: Online reviews vs personal recommendations",
+        "Section 4: Building long-term relationships",
+        "Section 5: Our word of mouth story",
+        "Conclusion: Join our referral network"
+      ],
+      "cta": "Heard about us? Experience the service everyone's talking about!"
+    },
+    {
+      "id": 37,
+      "title": "Holiday Home Maintenance for Christchurch Property Owners",
+      "slug": "holiday-home-maintenance-christchurch",
+      "category": "Handyman Services",
+      "tags": ["holiday home", "property maintenance", "second home"],
+      "target_keyword": "holiday home maintenance christchurch",
+      "word_count": 1200,
+      "priority": "low",
+      "content_outline": [
+        "Introduction: Maintaining your investment",
+        "Section 1: Regular inspection schedule",
+        "Section 2: Seasonal preparations",
+        "Section 3: Security considerations",
+        "Section 4: Guest-ready maintenance",
+        "Section 5: Property management support",
+        "Conclusion: Holiday home services"
+      ],
+      "cta": "Own a holiday home? Get reliable maintenance service!"
+    },
+    {
+      "id": 38,
+      "title": "Rental Property Maintenance: Landlord's Guide",
+      "slug": "rental-property-maintenance-landlords-guide",
+      "category": "Handyman Services",
+      "tags": ["rental property", "landlord", "property management"],
+      "target_keyword": "rental property maintenance christchurch",
+      "word_count": 1300,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Landlord responsibilities",
+        "Section 1: Regular maintenance schedule",
+        "Section 2: Between-tenancy repairs",
+        "Section 3: Emergency repair protocol",
+        "Section 4: Documentation and records",
+        "Section 5: Cost-effective solutions",
+        "Conclusion: Landlord services available"
+      ],
+      "cta": "Need reliable property maintenance? Get landlord service!"
+    },
+    {
+      "id": 39,
+      "title": "Weatherproofing Your Home: Seals, Caulking, and Protection",
+      "slug": "weatherproofing-home-seals-caulking",
+      "category": "Home Repairs",
+      "tags": ["weatherproofing", "seals", "energy efficiency"],
+      "target_keyword": "home weatherproofing christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Christchurch weather challenges",
+        "Section 1: Window and door seals",
+        "Section 2: Exterior caulking",
+        "Section 3: Weatherstrip maintenance",
+        "Section 4: Identifying air leaks",
+        "Section 5: Energy efficiency benefits",
+        "Conclusion: Weatherproofing service"
+      ],
+      "cta": "Feeling drafts? Get your home properly sealed!"
+    },
+    {
+      "id": 40,
+      "title": "Why Northcote Residents Choose Master Multi Tasker",
+      "slug": "why-northcote-residents-choose-master-multi-tasker",
+      "category": "Handyman Services",
+      "tags": ["northcote", "local service", "community"],
+      "target_keyword": "handyman northcote christchurch",
+      "word_count": 1100,
+      "priority": "high",
+      "content_outline": [
+        "Introduction: Serving Northcote",
+        "Section 1: Local presence and quick response",
+        "Section 2: Understanding local homes",
+        "Section 3: Community connections",
+        "Section 4: Neighbourly engagement",
+        "Section 5: Service area coverage",
+        "Conclusion: Your local handyman"
+      ],
+      "cta": "Live in Northcote? Get fast, local service from Steve!"
+    },
+    {
+      "id": 41,
+      "title": "Small Carpentry Jobs That Transform Your Home",
+      "slug": "small-carpentry-jobs-transform-home",
+      "category": "Carpentry & Joinery",
+      "tags": ["carpentry", "woodwork", "small jobs"],
+      "target_keyword": "small carpentry jobs christchurch",
+      "word_count": 1200,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Big impact from small jobs",
+        "Section 1: Shelf installation",
+        "Section 2: Trim and molding repairs",
+        "Section 3: Custom storage solutions",
+        "Section 4: Furniture repairs",
+        "Section 5: Decorative touches",
+        "Conclusion: Carpentry service"
+      ],
+      "cta": "Have a carpentry project? Get expert woodwork!"
+    },
+    {
+      "id": 42,
+      "title": "Before and After: Transforming Spaces with Small Changes",
+      "slug": "before-after-transforming-spaces",
+      "category": "Handyman Services",
+      "tags": ["before after", "transformations", "results"],
+      "target_keyword": "home transformations christchurch",
+      "word_count": 1300,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: The power of small changes",
+        "Section 1: Bathroom refresh story",
+        "Section 2: Wall repair transformation",
+        "Section 3: Garage organization makeover",
+        "Section 4: Door adjustment results",
+        "Section 5: Paint touch-up magic",
+        "Conclusion: Your transformation awaits"
+      ],
+      "cta": "Ready for your transformation? Get a free quote today!"
+    },
+    {
+      "id": 43,
+      "title": "Understanding Our Service Area: Christchurch Coverage",
+      "slug": "service-area-christchurch-coverage",
+      "category": "Handyman Services",
+      "tags": ["service area", "christchurch", "coverage"],
+      "target_keyword": "handyman service area christchurch",
+      "word_count": 1000,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Where we work",
+        "Section 1: Primary service areas",
+        "Section 2: Extended coverage",
+        "Section 3: Response times by area",
+        "Section 4: Travel considerations",
+        "Section 5: Special area services",
+        "Conclusion: Check your location"
+      ],
+      "cta": "Not sure if we cover your area? Call to confirm!"
+    },
+    {
+      "id": 44,
+      "title": "The Benefits of Regular Home Maintenance",
+      "slug": "benefits-regular-home-maintenance",
+      "category": "Handyman Services",
+      "tags": ["regular maintenance", "prevention", "home care"],
+      "target_keyword": "regular home maintenance christchurch",
+      "word_count": 1100,
+      "priority": "medium",
+      "content_outline": [
+        "Introduction: Prevention vs cure",
+        "Section 1: Cost savings over time",
+        "Section 2: Preserving property value",
+        "Section 3: Safety improvements",
+        "Section 4: Energy efficiency",
+        "Section 5: Peace of mind",
+        "Conclusion: Maintenance packages"
+      ],
+      "cta": "Want regular maintenance? Ask about our service packages!"
+    },
+    {
+      "id": 45,
+      "title": "Hose Reel Installation: Convenience for Your Garden",
+      "slug": "hose-reel-installation-garden-convenience",
+      "category": "Installation Services",
+      "tags": ["hose reel", "garden", "installation"],
+      "target_keyword": "hose reel installation christchurch",
+      "word_count": 1000,
+      "priority": "low",
+      "content_outline": [
+        "Introduction: Garden hose management",
+        "Section 1: Types of hose reels",
+        "Section 2: Installation location",
+        "Section 3: Mounting options",
+        "Section 4: Plumbing considerations",
+        "Section 5: Maintenance",
+        "Conclusion: Installation service"
+      ],
+      "cta": "Tired of tangled hoses? Get a reel installed!"
+    }
+  ],
+  "technical_seo": {
+    "site_structure": {
+      "recommended_pages": [
+        {"type": "homepage", "priority": "high", "focus_keyword": "handyman christchurch"},
+        {"type": "about", "priority": "high", "focus_keyword": "qualified tradesman christchurch"},
+        {"type": "services_overview", "priority": "high", "focus_keyword": "handyman services christchurch"},
+        {"type": "service_pages", "count": 25, "priority": "high"},
+        {"type": "blog", "priority": "medium"},
+        {"type": "contact", "priority": "high", "focus_keyword": "contact handyman christchurch"},
+        {"type": "testimonials", "priority": "medium"},
+        {"type": "faq", "priority": "medium", "focus_keyword": "handyman faq christchurch"},
+        {"type": "locations", "priority": "high"},
+        {"type": "service_areas", "priority": "high"}
+      ],
+      "url_structure": "/%category%/%postname%/"
+    },
+    "schema_markup": {
+      "required_types": [
+        "LocalBusiness",
+        "Service",
+        "Person",
+        "FAQPage",
+        "BreadcrumbList",
+        "Article"
+      ],
+      "local_business_details": {
+        "@type": "LocalBusiness",
+        "name": "Master Multi Tasker - Christchurch Handyman Services",
+        "image": "https://mastermultitasker.co.nz/wp-content/uploads/logo.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rosefield Lane",
+          "addressLocality": "Northcote",
+          "addressRegion": "Canterbury",
+          "postalCode": "8052",
+          "addressCountry": "NZ"
+        },
+        "telephone": "+64 27 4086 199",
+        "url": "https://mastermultitasker.co.nz",
+        "priceRange": "$$",
+        "openingHours": "Mo-Fr 08:00-17:00",
+        "areaServed": "Christchurch, Northcote, Redwood, Mairehau",
+        "hasMap": "https://goo.gl/maps/example"
+      }
+    },
+    "meta_tags": {
+      "site_title": "Master Multi Tasker | Handyman Services Christchurch | 43 Years Experience",
+      "site_description": "Qualified Tradesman with 43 years experience. Professional handyman services in Christchurch. Small jobs welcome! Call Steve: 027 4086 199",
+      "site_keywords": "handyman christchurch, christchurch handyman, handyman services, home repairs, qualified tradesman"
+    }
+  },
+  "internal_linking": {
+    "strategy": "Hub and spoke model with service pages as hubs",
+    "anchor_text_rules": [
+      "Use exact match sparingly (max 30%)",
+      "Use partial match naturally",
+      "Include branded anchors",
+      "Use generic anchors where natural"
+    ],
+    "silo_structure": {
+      "main_hub": "Services page",
+      "category_hubs": [
+        "Handyman Services",
+        "Home Repairs",
+        "Painting & Decorating",
+        "Carpentry & Joinery",
+        "Installation Services",
+        "Outdoor & Garden",
+        "Bathroom & Kitchen",
+        "Specialty Services"
+      ],
+      "supporting_content": "Blog posts linking to relevant service pages"
+    },
+    "link_targets": {
+      "homepage": 15,
+      "service_pages": 25,
+      "blog_posts": 45,
+      "location_pages": 15,
+      "about": 8,
+      "contact": 10
+    }
+  },
+  "content_strategy": {
+    "pillar_content": [
+      {
+        "title": "Complete Handyman Services Guide Christchurch",
+        "url": "/handyman-services-guide/",
+        "word_count": 3000,
+        "links_to": 25
+      },
+      {
+        "title": "Home Maintenance Masterclass",
+        "url": "/home-maintenance-masterclass/",
+        "word_count": 2500,
+        "links_to": 20
+      }
+    ],
+    "content_types": {
+      "how_to": 40,
+      "listicles": 30,
+      "case_studies": 15,
+      "guides": 15
+    },
+    "publishing_schedule": "2-3 posts per week",
+    "content_refresh": "Review and update top 10 posts every 6 months"
+  },
+  "created_at": "2026-03-27T00:00:00Z",
+  "created_by": "WPP-2.0-SEO-Process",
+  "version": "1.0"
+}

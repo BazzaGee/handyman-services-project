@@ -1,0 +1,368 @@
+{
+  "business_info": {
+    "name": "Master Multi Tasker - Christchurch Handyman Services",
+    "slug": "master-multi-tasker-christchurch-handyman-services-2",
+    "owner": "Steve (Stephen)",
+    "phone": "027 4086 199",
+    "formatted_phone": "+64 27 4086 199",
+    "email": "",
+    "website": "https://mastermultitasker.co.nz",
+    "address": {
+      "street": "Rosefield Lane",
+      "suburb": "Northcote",
+      "city": "Christchurch",
+      "region": "Canterbury",
+      "postcode": "8052",
+      "country": "New Zealand",
+      "full": "Rosefield Lane, Northcote, Christchurch 8052, New Zealand"
+    },
+    "hours": {
+      "monday": "08:00-17:00",
+      "tuesday": "08:00-17:00",
+      "wednesday": "08:00-17:00",
+      "thursday": "08:00-17:00",
+      "friday": "08:00-17:00",
+      "saturday": "Closed",
+      "sunday": "Closed"
+    },
+    "description": "Qualified Tradesman with 43 years experience. Specialising in small home maintenance jobs that larger contractors won't take. Gold Card discount available. Free quotes.",
+    "categories": [
+      "Handyman",
+      "Home Repair",
+      "Home Maintenance",
+      "Carpentry",
+      "Painting",
+      "Home Improvement"
+    ],
+    "services": [
+      "Door Repairs",
+      "Wall Repairs",
+      "Painting Touch-Ups",
+      "Caulking and Silicone",
+      "Curtain Hanging",
+      "Picture Hanging",
+      "Shelving Installation",
+      "Flat Pack Assembly",
+      "Deck Staining",
+      "Garden Tidy",
+      "Window Repairs",
+      "Cabinet Installation",
+      "Mobility Rails",
+      "Garage Organization",
+      "General Home Maintenance"
+    ],
+    "attributes": [
+      "Free Quotes",
+      "Senior Discount",
+      "Locally Owned",
+      "43 Years Experience",
+      "Qualified Tradesman"
+    ]
+  },
+  "citations": [
+    {
+      "id": 1,
+      "platform": "Google Business Profile",
+      "url": "",
+      "status": "not_created",
+      "priority": "critical",
+      "category": "major_directory",
+      "notes": "MOST IMPORTANT - Create immediately",
+      "action_required": "Create profile and complete all fields",
+      "completion_date": null
+    },
+    {
+      "id": 2,
+      "platform": "Yellow Pages NZ",
+      "url": "https://www.yellow.co.nz/",
+      "status": "not_created",
+      "priority": "high",
+      "category": "major_directory",
+      "notes": "Major NZ business directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 3,
+      "platform": "Finda",
+      "url": "https://www.finda.co.nz/",
+      "status": "not_created",
+      "priority": "high",
+      "category": "major_directory",
+      "notes": "Popular NZ business directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 4,
+      "platform": "Neighbourly",
+      "url": "https://www.neighbourly.co.nz/",
+      "profile_url": "https://cdn.neighbourly.co.nz/business/master-multi-tasker-christchurch-handyman-services",
+      "status": "exists",
+      "priority": "high",
+      "category": "major_directory",
+      "notes": "Already active - ensure NAP is consistent",
+      "action_required": "Verify and update if needed",
+      "completion_date": "2026-03-25"
+    },
+    {
+      "id": 5,
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/MasterMultiTasker/",
+      "profile_url": "https://www.facebook.com/MasterMultiTasker/",
+      "status": "exists",
+      "priority": "high",
+      "category": "social_media",
+      "notes": "Already active - ensure all info complete",
+      "action_required": "Verify business info and add services",
+      "completion_date": "2026-03-25"
+    },
+    {
+      "id": 6,
+      "platform": "No Cowboys",
+      "url": "https://www.nocowboys.co.nz/",
+      "status": "not_created",
+      "priority": "high",
+      "category": "trade_directory",
+      "notes": "Important for trade credibility in NZ",
+      "action_required": "Create tradesman profile",
+      "completion_date": null
+    },
+    {
+      "id": 7,
+      "platform": "Builders Crack",
+      "url": "https://www.builderscrack.co.nz/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "trade_directory",
+      "notes": "NZ trade marketplace - good for leads",
+      "action_required": "Create tradesperson profile",
+      "completion_date": null
+    },
+    {
+      "id": 8,
+      "platform": "Home Improvement Pages",
+      "url": "https://www.homeimprovementpages.co.nz/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "trade_directory",
+      "notes": "Trade-specific directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 9,
+      "platform": "Localist",
+      "url": "https://www.localist.co.nz/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "business_directory",
+      "notes": "NZ events and business directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 10,
+      "platform": "True Local",
+      "url": "https://www.truelocal.com.au/nz",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "business_directory",
+      "notes": "Australian/NZ business directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 11,
+      "platform": "Hotfrog",
+      "url": "https://www.hotfrog.nz/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "business_directory",
+      "notes": "International directory with NZ presence",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 12,
+      "platform": "Cylex",
+      "url": "https://www.cylex.co.nz/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "business_directory",
+      "notes": "NZ business directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 13,
+      "platform": "Fyple",
+      "url": "https://www.fyple.co.nz/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "business_directory",
+      "notes": "NZ business directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 14,
+      "platform": "Tupalo",
+      "url": "https://tupalo.com/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "business_directory",
+      "notes": "International directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 15,
+      "platform": "Womo",
+      "url": "https://www.womo.co.nz/",
+      "status": "not_created",
+      "priority": "low",
+      "category": "review_site",
+      "notes": "NZ review site",
+      "action_required": "Create profile for reviews",
+      "completion_date": null
+    },
+    {
+      "id": 16,
+      "platform": "Yelp NZ",
+      "url": "https://www.yelp.co.nz/",
+      "status": "not_created",
+      "priority": "low",
+      "category": "review_site",
+      "notes": "Review platform",
+      "action_required": "Claim business listing",
+      "completion_date": null
+    },
+    {
+      "id": 17,
+      "platform": "NZ Business",
+      "url": "https://www.nzbusiness.co.nz/",
+      "status": "not_created",
+      "priority": "low",
+      "category": "business_directory",
+      "notes": "NZ business directory",
+      "action_required": "Submit business listing",
+      "completion_date": null
+    },
+    {
+      "id": 18,
+      "platform": "Bing Places",
+      "url": "https://www.bing.com/places/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "search_engine",
+      "notes": "Microsoft's business listing",
+      "action_required": "Claim business listing",
+      "completion_date": null
+    },
+    {
+      "id": 19,
+      "platform": "Apple Maps",
+      "url": "https://mapsconnect.apple.com/",
+      "status": "not_created",
+      "priority": "medium",
+      "category": "search_engine",
+      "notes": "Submit via Apple Maps Connect",
+      "action_required": "Add business to Apple Maps",
+      "completion_date": null
+    },
+    {
+      "id": 20,
+      "platform": "Foursquare",
+      "url": "https://foursquare.com/",
+      "status": "not_created",
+      "priority": "low",
+      "category": "data_aggregator",
+      "notes": "Location data aggregator",
+      "action_required": "Create business listing",
+      "completion_date": null
+    }
+  ],
+  "nap_consistency_check": {
+    "business_name_formats": [
+      "Master Multi Tasker",
+      "Master Multi Tasker - Christchurch Handyman Services",
+      "Master Multi-Tasker",
+      "Christchurch Handyman Services"
+    ],
+    "recommended_format": "Master Multi Tasker - Christchurch Handyman Services",
+    "phone_formats": [
+      "027 4086 199",
+      "+64 27 4086 199",
+      "0274086199"
+    ],
+    "recommended_phone": "027 4086 199",
+    "address_formats": [
+      "Rosefield Lane, Northcote, Christchurch",
+      "Rosefield Lane, Northcote, Christchurch 8052",
+      "Rosefield Lane, Northcote, Christchurch, New Zealand"
+    ],
+    "recommended_address": "Rosefield Lane, Northcote, Christchurch 8052, New Zealand",
+    "discrepancies_found": [
+      "Need to standardize business name across all platforms",
+      "Ensure consistent phone formatting",
+      "Add postcode to address where missing"
+    ]
+  },
+  "submission_schedule": {
+    "week_1": [
+      "Google Business Profile",
+      "Yellow Pages NZ",
+      "Finda",
+      "No Cowboys"
+    ],
+    "week_2": [
+      "Builders Crack",
+      "Home Improvement Pages",
+      "Localist",
+      "Bing Places"
+    ],
+    "week_3": [
+      "True Local",
+      "Hotfrog",
+      "Cylex",
+      "Fyple"
+    ],
+    "week_4": [
+      "Tupalo",
+      "Womo",
+      "Yelp NZ",
+      "Apple Maps"
+    ]
+  },
+  "review_strategy": {
+    "priority_platforms": [
+      "Google Business Profile",
+      "Facebook",
+      "Neighbourly",
+      "No Cowboys"
+    ],
+    "review_request_process": [
+      "Complete job to customer satisfaction",
+      "Send thank you message within 24 hours",
+      "Include review request with direct links",
+      "Follow up after 1 week if no review",
+      "Respond to all reviews within 24 hours"
+    ],
+    "review_templates": {
+      "sms": "Hi {{name}}, thanks for choosing Master Multi Tasker! If you were happy with our work, would you mind leaving a quick review? It really helps: {{review_link}} Thanks! - Steve",
+      "email": "Subject: Thank you for choosing Master Multi Tasker!\n\nHi {{name}},\n\nThank you for trusting me with your {{job_type}}. I hope you're happy with the results!\n\nIf you have a moment, I'd really appreciate a review about your experience. It helps other Christchurch homeowners find reliable handyman services.\n\n[Leave a Review - Google]\n[Leave a Review - Facebook]\n\nThanks again for your business!\n\nSteve\nMaster Multi Tasker\n027 4086 199",
+      "card_qr": "Scan to leave a review"
+    }
+  },
+  "tracking": {
+    "citations_created": 2,
+    "citations_target": 20,
+    "completion_percentage": 10,
+    "last_updated": "2026-03-27T00:00:00Z",
+    "next_action": "Create Google Business Profile"
+  },
+  "created_at": "2026-03-27T00:00:00Z",
+  "created_by": "WPP-2.0-SEO-Process",
+  "version": "1.0"
+}

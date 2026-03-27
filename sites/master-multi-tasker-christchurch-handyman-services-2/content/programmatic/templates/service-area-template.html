@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handyman Services in {{area_name}} | Master Multi Tasker | 027 4086 199</title>
+    <meta name="description" content="Professional handyman services in {{area_name}}. 43 years experience, qualified tradesman. Free quotes! Call Steve: 027 4086 199">
+    <meta name="keywords" content="handyman {{area_name}}, home repairs {{area_name}}, {{area_name}} handyman services">
+    <link rel="canonical" href="{{canonical_url}}">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Master Multi Tasker - Christchurch Handyman Services",
+        "image": "{{business_image}}",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rosefield Lane",
+            "addressLocality": "Northcote",
+            "addressRegion": "Canterbury",
+            "postalCode": "8052",
+            "addressCountry": "NZ"
+        },
+        "telephone": "+64 27 4086 199",
+        "url": "{{business_url}}",
+        "priceRange": "$$",
+        "openingHours": "Mo-Fr 08:00-17:00",
+        "areaServed": {
+            "@type": "City",
+            "name": "{{area_name}}",
+            "containedInPlace": {
+                "@type": "State",
+                "name": "Canterbury"
+            }
+        },
+        "geo": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": {{area_latitude}},
+                "longitude": {{area_longitude}}
+            },
+            "geoRadius": "5000"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "{{home_url}}"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Service Areas",
+                "item": "{{service_areas_url}}"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "{{area_name}}",
+                "item": "{{current_url}}"
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="Breadcrumb">
+        <ol>
+            <li><a href="{{home_url}}">Home</a></li>
+            <li><a href="{{service_areas_url}}">Service Areas</a></li>
+            <li aria-current="page">{{area_name}}</li>
+        </ol>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Handyman Services in {{area_name}}</h1>
+            <p class="subtitle">Your Local Qualified Tradesman Serving {{area_name}} and Surrounding Areas</p>
+            <p class="distance">Based in Northcote, just {{distance_from_base}} from {{area_name}}</p>
+            <div class="cta-buttons">
+                <a href="tel:+64274086199" class="btn-primary">Call Steve: 027 4086 199</a>
+                <a href="{{contact_url}}" class="btn-secondary">Get Free Quote</a>
+            </div>
+        </section>
+
+        <!-- Area Introduction -->
+        <section class="area-intro">
+            <h2>Handyman Services in {{area_name}}</h2>
+            <p>{{area_description}}</p>
+            <p>{{area_demographics}}</p>
+            
+            <div class="area-highlights">
+                <h3>About {{area_name}}</h3>
+                <p>Located in Christchurch, {{area_name}} is known for {{area_landmarks}}. As a local business based nearby in Northcote, we're familiar with the types of homes and common maintenance needs in this area.</p>
+            </div>
+        </section>
+
+        <!-- Popular Services -->
+        <section class="popular-services">
+            <h2>Popular Services in {{area_name}}</h2>
+            <p>Based on our experience serving {{area_name}}, here are the most requested services:</p>
+            <ul>
+                {{popular_services_in_area}}
+            </ul>
+        </section>
+
+        <!-- Why Choose Local -->
+        <section class="why-local">
+            <h2>Why Choose a Local {{area_name}} Handyman?</h2>
+            <ul>
+                <li><strong>Quick Response:</strong> Being local means faster service</li>
+                <li><strong>Local Knowledge:</strong> Understanding {{area_name}} homes and common issues</li>
+                <li><strong>Community Focused:</strong> Supporting local business supports the community</li>
+                <li><strong>Word of Mouth Reputation:</strong> Our reputation is built on local recommendations</li>
+                <li><strong>Flexible Scheduling:</strong> Easy to accommodate your schedule</li>
+            </ul>
+        </section>
+
+        <!-- Services Grid -->
+        <section class="services-grid">
+            <h2>All Services Available in {{area_name}}</h2>
+            <div class="service-cards">
+                <article class="service-card">
+                    <h3><a href="{{service_url}}/door-repairs/{{area_slug}}">Door Repairs</a></h3>
+                    <p>Fixing sticking doors, trimming, hinges, and handles</p>
+                </article>
+                <article class="service-card">
+                    <h3><a href="{{service_url}}/wall-repairs/{{area_slug}}">Wall Repairs</a></h3>
+                    <p>Hole patching, plastering, and paint touch-ups</p>
+                </article>
+                <article class="service-card">
+                    <h3><a href="{{service_url}}/painting/{{area_slug}}">Painting</a></h3>
+                    <p>Touch-ups, feature walls, and small painting jobs</p>
+                </article>
+                <article class="service-card">
+                    <h3><a href="{{service_url}}/caulking/{{area_slug}}">Caulking & Sealing</a></h3>
+                    <p>Bathroom and kitchen silicone replacement</p>
+                </article>
+                <article class="service-card">
+                    <h3><a href="{{service_url}}/installation/{{area_slug}}">Installation</a></h3>
+                    <p>Shelves, curtains, pictures, and fixtures</p>
+                </article>
+                <article class="service-card">
+                    <h3><a href="{{service_url}}/carpentry/{{area_slug}}">Carpentry</a></h3>
+                    <p>Custom woodwork and small carpentry jobs</p>
+                </article>
+                <article class="service-card">
+                    <h3><a href="{{service_url}}/assembly/{{area_slug}}">Assembly</a></h3>
+                    <p>Flat pack and furniture assembly</p>
+                </article>
+                <article class="service-card">
+                    <h3><a href="{{service_url}}/outdoor/{{area_slug}}">Outdoor</a></h3>
+                    <p>Deck care, garden tidy, and exterior work</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Local Landmarks -->
+        <section class="local-landmarks">
+            <h2>Areas We Serve Near {{area_name}}</h2>
+            <p>We regularly provide handyman services to homes near:</p>
+            <ul>
+                {{area_landmarks_list}}
+            </ul>
+            <p>Whether you're near {{nearby_areas}}, we're happy to help with your home maintenance needs.</p>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <h2>What {{area_name}} Residents Say</h2>
+            <blockquote>
+                <p>"Steve did an amazing job on our door repairs. He was prompt, professional, and the price was very reasonable. Highly recommend for anyone in {{area_name}}!"</p>
+                <footer>- Sarah M., {{area_name}}</footer>
+            </blockquote>
+            <blockquote>
+                <p>"Finally found a handyman who actually answers the phone and shows up when he says he will. Great work on our wall repairs."</p>
+                <footer>- Mike T., {{area_name}}</footer>
+            </blockquote>
+        </section>
+
+        <!-- Response Time -->
+        <section class="response-time">
+            <h2>Our Service Commitment to {{area_name}}</h2>
+            <ul>
+                <li><strong>Response Time:</strong> We aim to respond to all {{area_name}} inquiries within 24 hours</li>
+                <li><strong>Arrival:</strong> We arrive on time, every time</li>
+                <li><strong>Quality:</strong> 43 years of experience means quality work</li>
+                <li><strong>Respect:</strong> We treat your home with care and respect</li>
+                <li><strong>Cleanup:</strong> We leave your home clean and tidy</li>
+            </ul>
+        </section>
+
+        <!-- Nearby Areas -->
+        <section class="nearby-areas">
+            <h2>Nearby Areas We Also Serve</h2>
+            <p>In addition to {{area_name}}, we provide handyman services to:</p>
+            <ul>
+                {{nearby_area_links}}
+            </ul>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq">
+            <h2>{{area_name}} Handyman FAQ</h2>
+            <details>
+                <summary>Do you charge extra for traveling to {{area_name}}?</summary>
+                <p>No, we don't charge extra travel fees for {{area_name}}. Our quotes include all travel costs within our service area.</p>
+            </details>
+            <details>
+                <summary>How soon can you come to {{area_name}}?</summary>
+                <p>We typically have availability within 2-3 days for {{area_name}}. For urgent repairs, we can often accommodate same-day or next-day service.</p>
+            </details>
+            <details>
+                <summary>Do you know the types of homes in {{area_name}}?</summary>
+                <p>Yes! With 43 years in the trade and being local to Northcote, we're very familiar with the housing stock in {{area_name}} and the common maintenance issues.</p>
+            </details>
+            <details>
+                <summary>Can you do small jobs in {{area_name}}?</summary>
+                <p>Absolutely! We specialize in the small jobs that larger contractors won't take. No job is too small.</p>
+            </details>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h2>Need a Handyman in {{area_name}}?</h2>
+            <p>Don't wait until small problems become big ones. Get expert help from a qualified tradesman with 43 years experience.</p>
+            <div class="cta-buttons">
+                <a href="tel:+64274086199" class="btn-primary btn-large">Call Now: 027 4086 199</a>
+                <a href="{{contact_url}}" class="btn-secondary btn-large">Request Free Quote</a>
+            </div>
+            <p class="guarantee">Free Quotes • Gold Card Discount • Same Week Service Available</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3>Contact Master Multi Tasker</h3>
+                <p>Phone: <a href="tel:+64274086199">027 4086 199</a></p>
+                <p>Location: Rosefield Lane, Northcote, Christchurch</p>
+                <p>Service Area: Christchurch and surrounding suburbs including {{area_name}}</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="{{home_url}}">Home</a></li>
+                    <li><a href="{{services_url}}">Services</a></li>
+                    <li><a href="{{service_areas_url}}">Service Areas</a></li>
+                    <li><a href="{{about_url}}">About</a></li>
+                    <li><a href="{{contact_url}}">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Master Multi Tasker - Christchurch Handyman Services. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
